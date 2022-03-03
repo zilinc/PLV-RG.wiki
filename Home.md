@@ -1,4 +1,4 @@
-# Programming Languages and Verification (PL&V) Reading Group
+# Programming Languages and Verification Reading Group
 
 ## Introduction
 
