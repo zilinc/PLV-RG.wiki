@@ -1,4 +1,6 @@
-# Introduction
+# Programming Languages and Verification (PL&V) Reading Group
+
+## Introduction
 
 Welcome to the Programming Languages and Verification (PL&V) reading group.  The aim of this group is to provide a forum to read and discuss papers on topics such as proof theory, functional programming, type theory, and program verification (see our suggested and past papers if you want more of an idea of what we read). We currently alternate between paper reading and formalisation presentations. The latter allows RG members to demonstrate their own formalisation work in various theorem provers, or to get some hands-on experience with theorem proving. We previously [formalised](https://github.com/zilinc/PLV-RG/blob/master/Imp.v) a simple language in Coq following a text book.
 
@@ -20,11 +22,11 @@ The basic mechanics/rules are:
 We have a mailing list and a slack channel for announcements and discussions. Please message [@zilinc](https://github.com/zilinc) if you want to be added.
 
 
-# Previous papers
+## Previous papers
 
 [Previous papers page](https://github.com/zilinc/PLV-RG/wiki/Previous-Papers)
 
-# Suggested Papers
+## Suggested Papers
 
 [Suggested papers page](https://github.com/zilinc/PLV-RG/wiki/Suggested-Papers)
 
