@@ -2,7 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 08 Mar 2022 |  | |
+| 08 Mar 2022 | Dybjer, P. (2000). A general formulation of simultaneous inductive-recursive definitions in type theory. Journal of Symbolic Logic, 65(2), 525-549. doi:https://doi.org/10.2307/2586554 | |
 | 01 Mar 2022 | Vincent's sep logic formalisation. (part 2) | Vincent |
 | 22 Feb 2022 | Jade Alglave, Luc Maranget, and Michael Tautschnig. 2014. Herding Cats: Modelling, Simulation, Testing, and Data Mining for Weak Memory. ACM Trans. Program. Lang. Syst. 36, 2, Article 7 (July 2014), 74 pages. DOI:https://doi.org/10.1145/2627752 from sections 1 through to 4 (inclusive). | |
 | 15 Feb 2022 | Vincent's sep logic formalisation. Suggested reading: <br />* Alexey Gotsman, Josh Berdine, Byron Cook. 2011. Precision and the Conjunction Rule in Concurrent Separation Logic. Electronic Notes in Theoretical Computer Science, Volume 276. Pages 171-190, DOI:https://doi.org/10.1016/j.entcs.2011.09.021. <br />* Stephen Brookes and Peter W. O'Hearn. 2016. Concurrent separation logic. ACM SIGLOG News 3, 3 (July 2016), 47–65. DOI:https://doi.org/10.1145/2984450.2984457 | Vincent |
