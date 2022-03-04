@@ -20,15 +20,15 @@ In reverse chronological order.
 | 24 Aug 2021 | Coq formalisation session |  |
 | 10 Aug 2021 | Coq formalisation session |  |
 | 03 Aug 2021 | Aleksandar Nanevski, Viktor Vafeiadis, and Josh Berdine. 2010. Structuring the verification of heap-manipulating programs. POPL '10. DOI:https://doi.org/10.1145/1706299.1706331 |  |
-| 13 July 2021 | Michael Sammler, et. al. 2021. RefinedC: automating the foundational verification of C code with refined ownership types. PLDI 2021. DOI:https://doi.org/10.1145/3453483.3454036 |  |
-| 08 June 2021 | Noam Zeilberger. 2008. Focusing and higher-order abstract syntax. POPL '08. pp. 359–369. DOI:https://doi.org/10.1145/1328438.1328482 | |
-| 01 June 2021 | David Van Horn and Matthew Might. 2010. Abstracting abstract machines. ICFP '10. Association for Computing Machinery, New York, NY, USA, 51–62. DOI:https://doi.org/10.1145/1863543.1863553 |  |
+| 13 Jul 2021 | Michael Sammler, et. al. 2021. RefinedC: automating the foundational verification of C code with refined ownership types. PLDI 2021. DOI:https://doi.org/10.1145/3453483.3454036 |  |
+| 08 Jun 2021 | Noam Zeilberger. 2008. Focusing and higher-order abstract syntax. POPL '08. pp. 359–369. DOI:https://doi.org/10.1145/1328438.1328482 | |
+| 01 Jun 2021 | David Van Horn and Matthew Might. 2010. Abstracting abstract machines. ICFP '10. Association for Computing Machinery, New York, NY, USA, 51–62. DOI:https://doi.org/10.1145/1863543.1863553 |  |
 | 25 May 2021 | The IRIS Team. [Iris tutorial POPL 2021](https://www.youtube.com/watch?v=LjXaffBpMag). Video Tutorial |  |
 | 18 May 2021 | G. Bierman, A. Gordon, C. Hriţcu, and D. Langworthy. 2010. ICFP '10. pp. 105–116. DOI:https://doi.org/10.1145/1863543.1863560 |  |
 | 11 May 2021 | Piecha, T., Schroeder-Heister, P. 2019. Incompleteness of Intuitionistic Propositional Logic with Respect to Proof-Theoretic Semantics. Studia Logica 107, pp. 233–246. https://doi.org/10.1007/s11225-018-9823-7 |  |
 | 04 May 2021 | Giuseppe Castagna and Alain Frisch. 2005. A gentle introduction to semantic subtyping. PPDP '05. pp. 198–199. DOI:https://doi.org/10.1145/1069774.1069793 |  |
-| 27 April 2021, 20 April 2021 | Nico Lehmann and Éric Tanter. 2017. Gradual refinement types. POPL 2017. pp. 775–788. DOI:https://doi.org/10.1145/3009837.3009856 |  |
-| 13 April 2021 | Patrick M. Rondon, Ming Kawaguci, and Ranjit Jhala. 2008. Liquid types. PLDI '08. pp. 159–169. DOI:https://doi.org/10.1145/1375581.1375602 |  |
+| 27 Apr 2021, 20 Apr 2021 | Nico Lehmann and Éric Tanter. 2017. Gradual refinement types. POPL 2017. pp. 775–788. DOI:https://doi.org/10.1145/3009837.3009856 |  |
+| 13 Apr 2021 | Patrick M. Rondon, Ming Kawaguci, and Ranjit Jhala. 2008. Liquid types. PLDI '08. pp. 159–169. DOI:https://doi.org/10.1145/1375581.1375602 |  |
 | 06 Apr 2021 | No reading group |  |
 | 30 Mar 2021 | D. Kesner. 2007. The Theory of Calculi with Explicit Substitutions Revisited. Computer Science Logic. CSL 2007. https://doi.org/10.1007/978-3-540-74915-8_20 |  |
 | 23 Mar 2021 | Andrew Moran and David Sands. 1999. Improvement in a lazy context: an operational theory for call-by-need. In Proceedings of the 26th ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '99). Association for Computing Machinery, New York, NY, USA, 43–56. DOI:https://doi.org/10.1145/292540.292547 |  |
