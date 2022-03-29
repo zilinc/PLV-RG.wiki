@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 29 Mar 2022 | Selene's Isabelle formalisation on memory safety. Reference: https://arxiv.org/pdf/1705.07354.pdf | Selene | 
+| 22 Mar 2022 | John C. Mitchell and Gordon D. Plotkin. 1988. Abstract types have existential type. ACM Trans. Program. Lang. Syst. 10, 3 (July 1988), 470–502. DOI:https://doi.org/10.1145/44501.45065 |  |
+| 15 Mar 2022 | Zilin's Agda formalisation on refinement types | Zilin |
 | 08 Mar 2022 | Dybjer, P. (2000). A general formulation of simultaneous inductive-recursive definitions in type theory. Journal of Symbolic Logic, 65(2), 525-549. doi:https://doi.org/10.2307/2586554 | |
 | 01 Mar 2022 | Vincent's sep logic formalisation. (part 2) | Vincent |
 | 22 Feb 2022 | Jade Alglave, Luc Maranget, and Michael Tautschnig. 2014. Herding Cats: Modelling, Simulation, Testing, and Data Mining for Weak Memory. ACM Trans. Program. Lang. Syst. 36, 2, Article 7 (July 2014), 74 pages. DOI:https://doi.org/10.1145/2627752 from sections 1 through to 4 (inclusive). | |
