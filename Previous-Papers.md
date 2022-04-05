@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 05 Apr 2022 | Beniamino Accattoli, Ugo Dal Lago, and Gabriele Vanoni. 2020. The Machinery of Interaction. PPDP '20. Association for Computing Machinery, New York, NY, USA, Article 4, 1–15. DOI:https://doi.org/10.1145/3414080.3414108 | |
 | 29 Mar 2022 | Selene's Isabelle formalisation on memory safety. Reference: https://arxiv.org/pdf/1705.07354.pdf | Selene | 
 | 22 Mar 2022 | John C. Mitchell and Gordon D. Plotkin. 1988. Abstract types have existential type. ACM Trans. Program. Lang. Syst. 10, 3 (July 1988), 470–502. DOI:https://doi.org/10.1145/44501.45065 |  |
 | 15 Mar 2022 | Zilin's Agda formalisation on refinement types | Zilin |
