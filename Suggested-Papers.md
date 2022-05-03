@@ -15,7 +15,6 @@
 | Farmer W.M. (2016) Incorporating Quotation and Evaluation into Church’s Type Theory: Syntax and Semantics. CICM 2016. Lecture Notes in Computer Science, vol 9791. DOI:https://doi.org/10.1007/978-3-319-42547-4_7 | Vincent |
 | Kaposi A., Kovács A., Kraus N. 2019. Shallow Embedding of Type Theory is Morally Correct. MPC 2019. Lecture Notes in Computer Science, vol 11825. DOI:https://doi.org/10.1007/978-3-030-33636-3_12 |  |
 | Harvey Tuch, Gerwin Klein, and Michael Norrish. 2007. Types, bytes, and separation logic. *SIGPLAN Not.* 42, 1 (January 2007), 97–108. DOI:https://doi.org/10.1145/1190215.1190234 |  |
-| C. Rizkallah, D. Garbuzov and S. Zdancewic. (2018). A Formal Equational Theory for Call-By-Push-Value. *Interactive Theorem Proving 2018 (ITP 2018)*. pages 523‒541. |  |
 | J. Nagele, V. van Oostrom, C. Sternagel. (2016). A Short Mechanized Proof of the Church-Rosser Theorem by the Z-property for the λβ-calculus in Nominal Isabelle. https://arxiv.org/abs/1609.03139 |  |
 | McBride C. (2015) Turing-Completeness Totally Free. In: Hinze R., Voigtländer J. (eds) Mathematics of Program Construction. MPC 2015. Lecture Notes in Computer Science, vol 9129. Springer, Cham. DOI=https://doi.org/10.1007/978-3-319-19797-5\_13 |  |
 | Emina Torlak and Rastislav Bodik. 2014. A lightweight symbolic virtual machine for solver-aided host languages. In *Proceedings of the 35th ACM SIGPLAN Conference on Programming Language Design and Implementation* (PLDI '14). ACM, New York, NY, USA, 530-541. DOI:https://doi.org/10.1145/2594291.2594340 |  |
