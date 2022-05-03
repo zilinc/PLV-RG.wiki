@@ -2,6 +2,11 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 10 May 2022 | The first half of Chapter 13: Abstract Interpretation. Tobias Nipkow, Gerwin Klein. 2021. Concrete Semantics with Isabelle/HOL. Springer-Verlag. | |
+| 03 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. <br />Her formalisation: https://github.com/ZhuoZoeyChen/HOL-wcbv-reasonable <br />It is based on the Coq formalisation: https://ps.uni-saarland.de/extras/wcbv-reasonable/ | Zoey |
+| 26 Apr 2022 | Cuoq, P., Kirchner, F., Kosmatov, N., Prevosto, V., Signoles, J., Yakobowski, B. (2012). Frama-C. SEFM 2012. Lecture Notes in Computer Science, vol 7504. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-33826-7_16 | |
+| 19 Apr 2022 | No RG due to UoMelb Easter Holiday | |
+| 12 Apr 2022 | Selene's Isabelle formalisation on memory safety (cont'd) | Selene |
 | 05 Apr 2022 | Beniamino Accattoli, Ugo Dal Lago, and Gabriele Vanoni. 2020. The Machinery of Interaction. PPDP '20. Association for Computing Machinery, New York, NY, USA, Article 4, 1–15. DOI:https://doi.org/10.1145/3414080.3414108 | |
 | 29 Mar 2022 | Selene's Isabelle formalisation on memory safety. Reference: https://arxiv.org/pdf/1705.07354.pdf | Selene | 
 | 22 Mar 2022 | John C. Mitchell and Gordon D. Plotkin. 1988. Abstract types have existential type. ACM Trans. Program. Lang. Syst. 10, 3 (July 1988), 470–502. DOI:https://doi.org/10.1145/44501.45065 |  |
