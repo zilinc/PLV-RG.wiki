@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 24 May 2022 | The second half of Chapter 13: Abstract Interpretation. Tobias Nipkow, Gerwin Klein. 2021. Concrete Semantics with Isabelle/HOL. Springer-Verlag. | |
+| 17 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. (Cont'd) | Zoey |
 | 10 May 2022 | The first half of Chapter 13: Abstract Interpretation. Tobias Nipkow, Gerwin Klein. 2021. Concrete Semantics with Isabelle/HOL. Springer-Verlag. | |
 | 03 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. <br />Her formalisation: https://github.com/ZhuoZoeyChen/HOL-wcbv-reasonable <br />It is based on the Coq formalisation: https://ps.uni-saarland.de/extras/wcbv-reasonable/ | Zoey |
 | 26 Apr 2022 | Cuoq, P., Kirchner, F., Kosmatov, N., Prevosto, V., Signoles, J., Yakobowski, B. (2012). Frama-C. SEFM 2012. Lecture Notes in Computer Science, vol 7504. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-33826-7_16 | |
