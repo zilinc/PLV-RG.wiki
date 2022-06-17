@@ -2,7 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 21 Jul 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 (Cont'd) |  |
+| 28 Jul 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 (Cont'd) |  |
+| 21 Jul 2022 | Shortest path formalisation by Christine | Christine |
 | 14 Jul 2022 | In person free discussion @ UoM | |
 | 07 Jul 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 | |
 | 31 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. (Part 3) | Zoey |
