@@ -2,10 +2,13 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 28 Jul 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 (Cont'd) |  |
-| 21 Jul 2022 | Shortest path formalisation by Christine | Christine |
-| 14 Jul 2022 | In person free discussion @ UoM | |
-| 07 Jul 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 | |
+| 19 Jul 2022 | Raphael to present his work on termination checking | Raphael |
+| 12 Jul 2022 | Derek Dreyer. Milner Award Lecture: The Type Soundness Theorem That You Really Want to Prove (and now you can (https://www.youtube.com/watch?v=8Xyk_dGcAwk). POPL 2018. |  |
+| 05 Jul 2022 | Zilin presents his paper draft: A Hoare-Logic Style Refinement Types Formalisation (to appear in TyDe'22) | Zilin |
+| 28 Jun 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 (Cont'd) |  |
+| 21 Jun 2022 | Shortest path formalisation by Christine | Christine |
+| 14 Jun 2022 | In person free discussion @ UoM | |
+| 07 Jun 2022 | A.K. Wright, M. Felleisen. 1994. A Syntactic Approach to Type Soundness. Information and Computation, Volume 115, Issue 1, 1994, Pages 38-94, ISSN 0890-5401. https://doi.org/10.1006/inco.1994.1093 | |
 | 31 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. (Part 3) | Zoey |
 | 24 May 2022 | The second half of Chapter 13: Abstract Interpretation. Tobias Nipkow, Gerwin Klein. 2021. Concrete Semantics with Isabelle/HOL. Springer-Verlag. | |
 | 17 May 2022 | Zoey's HOL formalisation of cost models for weak call by value lambda calculus. (Part 2) | Zoey |
