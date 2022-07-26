@@ -2,7 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 19 Jul 2022 | Raphael to present his work on termination checking | Raphael |
+| 26 Jul 2022 | Raphael to present his work on termination checking | Raphael |
 | 19 Jul 2022 | Andreas Abel, Thorsten Altenkirch. 2002. A predicative analysis of structural recursion. JFP. https://doi.org/10.1017/S0956796801004191 |  |
 | 12 Jul 2022 | Derek Dreyer. Milner Award Lecture: The Type Soundness Theorem That You Really Want to Prove (and now you can (https://www.youtube.com/watch?v=8Xyk_dGcAwk). POPL 2018. |  |
 | 05 Jul 2022 | Zilin presents his paper draft: A Hoare-Logic Style Refinement Types Formalisation (to appear in TyDe'22) | Zilin |
