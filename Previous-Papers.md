@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 30 Aug 2022 | Derek Dreyer, Karl Crary, and Robert Harper. 2003. A type system for higher-order modules. SIGPLAN Not. 38, 1 (January 2003), 236–249. https://doi.org/10.1145/640128.604151 |  |
+| 23 Aug 2022 | Karl Crary. 2019. Fully abstract module compilation. Proc. ACM Program. Lang. 3, POPL, Article 10 (January 2019), 29 pages. https://doi.org/10.1145/3290323 |  |
+| 16 Aug 2022 | Cancelled |  |
 | 09 Aug 2022 | Joshua Yanovski, Hoang-Hai Dang, Ralf Jung, and Derek Dreyer. 2021. GhostCell: Separating Permissions from Data in Rust.Proc. ACM Program. Lang. 5, ICFP, Article 92 (August 2021), 30 pages. https://doi.org/10.1145/3473597 (cont'd) |  |
 | 02 Aug 2022 | Joshua Yanovski, Hoang-Hai Dang, Ralf Jung, and Derek Dreyer. 2021. GhostCell: Separating Permissions from Data in Rust.Proc. ACM Program. Lang. 5, ICFP, Article 92 (August 2021), 30 pages. https://doi.org/10.1145/3473597 |  |
 | 26 Jul 2022 | Raphael to present his work on termination checking | Raphael |
