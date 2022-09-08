@@ -143,7 +143,7 @@ In reverse chronological order.
 | 26 Mar 2019, 02 Apr 2019 | Abate, C. et al. (2018). Journey Beyond Full Abstraction: Exploring Robust Property Preservation for Secure Compilation. doi:https://doi.org/10.1109/CSF.2019.00025 |  |
 | 19 Mar 2019 | Mike Gordon. (1996). Set theory, higher order logic or both?. TPHOLs 1996: Theorem Proving in Higher Order Logics. pp. 191–201. DOI:https://doi.org/10.1007/BFb0105405 |  |
 | 12 Mar 2019 | Presentation on Wadler's Theorems for Free | Santiago |
-| 12 Feb 201919 Feb 201926 Feb 201905 Mar 2019 | Wadler, P. (1989). Theorems for free!. *4'th International Conference on Functional Programming and Computer Architecture*, London, September 1989. |  |
+| 12 Feb 2019, 19 Feb 2019, 26 Feb 2019, 05 Mar 2019 | Wadler, P. (1989). Theorems for free!. *4'th International Conference on Functional Programming and Computer Architecture*, London, September 1989. |  |
 | 05 Feb 2019 | Bernardy, J., et al. (2017). Linear Haskell: practical linearity in a higher–order polymorphic language. *Proceedings of the ACM on Programming Languages*, 2(POPL), pp.1–29. https://arxiv.org/abs/1710.09756 |  |
 | 27 Jan 2019 | Wadler, P. (1990). Linear types can change the world!. *Programming Concepts and Methods*, M. Broy and C. Jones, editors, North Holland, 1990. |  |
 | 08 Jan 2019 | Myhill, J. (1973), Embedding Classical Logic in Intuitionistic Logic. *Mathematical Logic Quarterly*, 19. pp. 93–96. doi:https://doi.org/10.1002/malq.19730190307 |  |
