@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 13 Sep 2022 | Christine gives a practice talk, or Louis presents his formalisation |  |
+| 06 Sep 2022 | Feedback session for Zilin's thesis |  |
 | 30 Aug 2022 | Derek Dreyer, Karl Crary, and Robert Harper. 2003. A type system for higher-order modules. SIGPLAN Not. 38, 1 (January 2003), 236–249. https://doi.org/10.1145/640128.604151 |  |
 | 23 Aug 2022 | Karl Crary. 2019. Fully abstract module compilation. Proc. ACM Program. Lang. 3, POPL, Article 10 (January 2019), 29 pages. https://doi.org/10.1145/3290323 |  |
 | 16 Aug 2022 | Cancelled |  |
