@@ -3,7 +3,7 @@ In reverse chronological order.
 | Date | Paper | Presented By |
 | --- | --- | --- |
 | 20 Sep 2022 | Yao Li and Stephanie Weirich. 2022. Program Adverbs and Tlön Embeddings. Proc. ACM Program. Lang. 6, ICFP, Article 101 (August 2022), 32 pages. https://doi.org/10.1145/3547632  https://arxiv.org/pdf/2207.05227.pdf |  |
-| 13 Sep 2022 | Louis presented on suffix arrays |  |
+| 13 Sep 2022 | Louis presented on suffix arrays | Louis |
 | 06 Sep 2022 | Feedback session for Zilin's thesis |  |
 | 30 Aug 2022 | Derek Dreyer, Karl Crary, and Robert Harper. 2003. A type system for higher-order modules. SIGPLAN Not. 38, 1 (January 2003), 236–249. https://doi.org/10.1145/640128.604151 |  |
 | 23 Aug 2022 | Karl Crary. 2019. Fully abstract module compilation. Proc. ACM Program. Lang. 3, POPL, Article 10 (January 2019), 29 pages. https://doi.org/10.1145/3290323 |  |
