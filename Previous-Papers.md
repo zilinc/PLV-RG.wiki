@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 27 Sep 2022 | Cancelled |  |
 | 20 Sep 2022 | Yao Li and Stephanie Weirich. 2022. Program Adverbs and Tlön Embeddings. Proc. ACM Program. Lang. 6, ICFP, Article 101 (August 2022), 32 pages. https://doi.org/10.1145/3547632  https://arxiv.org/pdf/2207.05227.pdf |  |
 | 13 Sep 2022 | Louis presented on suffix arrays | Louis |
 | 06 Sep 2022 | Feedback session for Zilin's thesis |  |
