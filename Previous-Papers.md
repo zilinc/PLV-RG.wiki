@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 11 Oct 2022 | Viktor Vafeiadis and Chinmay Narayan. 2013. Relaxed separation logic: a program logic for C11 concurrency. In Proceedings of the 2013. OOPSLA '13. https://doi.org/10.1145/2509136.2509532 |  |
+| 02 Oct 2022 | Leuschel, M., Tamarit, S., Vidal, G. (2010). Fast and Accurate Strong Termination Analysis with an Application to Partial Evaluation. WFLP 2009. https://doi.org/10.1007/978-3-642-11999-6_8 |  |
 | 27 Sep 2022 | Cancelled |  |
 | 20 Sep 2022 | Yao Li and Stephanie Weirich. 2022. Program Adverbs and Tlön Embeddings. Proc. ACM Program. Lang. 6, ICFP, Article 101 (August 2022), 32 pages. https://doi.org/10.1145/3547632  https://arxiv.org/pdf/2207.05227.pdf |  |
 | 13 Sep 2022 | Louis presented on suffix arrays | Louis |
