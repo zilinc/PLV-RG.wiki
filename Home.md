@@ -19,7 +19,7 @@ The basic mechanics/rules are:
 
 **Organiser:** [@vjackson725](https://github.com/vjackson725)
 
-We have a mailing list and a slack channel for announcements and discussions. Please message [@zilinc](https://github.com/zilinc) if you want to be added.
+We have a mailing list and a slack channel for announcements and discussions. Please contact the organiser to be added.
 
 
 ## Previous papers
