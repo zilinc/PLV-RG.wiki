@@ -2,7 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 11 Oct 2022 | Viktor Vafeiadis and Chinmay Narayan. 2013. Relaxed separation logic: a program logic for C11 concurrency. In Proceedings of the 2013. OOPSLA '13. https://doi.org/10.1145/2509136.2509532 |  |
+| 18 Oct 2022 | Pengbo Yan and Toby Murray. 2021. SecRSL: security separation logic for C11 release-acquire concurrency. Proc. ACM Program. Lang. 5, OOPSLA, Article 99 (October 2021), 26 pages. https://doi.org/10.1145/3485476 | Pengbo |
+| 11 Oct 2022 | Viktor Vafeiadis and Chinmay Narayan. 2013. Relaxed separation logic: a program logic for C11 concurrency. In Proceedings of the 2013. OOPSLA '13. https://doi.org/10.1145/2509136.2509532 | Pengbo |
 | 02 Oct 2022 | Leuschel, M., Tamarit, S., Vidal, G. (2010). Fast and Accurate Strong Termination Analysis with an Application to Partial Evaluation. WFLP 2009. https://doi.org/10.1007/978-3-642-11999-6_8 |  |
 | 27 Sep 2022 | Cancelled |  |
 | 20 Sep 2022 | Yao Li and Stephanie Weirich. 2022. Program Adverbs and Tlön Embeddings. Proc. ACM Program. Lang. 6, ICFP, Article 101 (August 2022), 32 pages. https://doi.org/10.1145/3547632  https://arxiv.org/pdf/2207.05227.pdf |  |
