@@ -2,8 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- | 
-| 08 Oct 2022 | Vafeiadis, V., Parkinson, M. (2007). A Marriage of Rely/Guarantee and Separation Logic. CONCUR 2007. https://doi.org/10.1007/978-3-540-74407-8_18 (continued) |  |
-| 01 Oct 2022 | Cancelled |  |
+| 22 Nov 2022 | Dal Lago, U. (2022). Implicit computation complexity in higher-order programming languages: A Survey in Memory of Martin Hofmann. Mathematical Structures in Computer Science, 1-17. [doi.org/10.1017/S0960129521000505](x-webdoc://D72D4B3B-CA1B-4E66-81D4-F698BD56784E/doi.org/10.1017/S0960129521000505) |  |
+| 15 Nov 2022 | Owens, S., Reppy, J., & Turon, A. (2009). Regular-expression derivatives re-examined. Journal of Functional Programming, 19(2), 173-190. [doi.org/10.1017/S0956796808007090](x-webdoc://877D25F5-EFCB-4655-AD7F-201CD834C3FD/doi.org/10.1017/S0956796808007090) |  | 
+| 08 Nov 2022 | Vafeiadis, V., Parkinson, M. (2007). A Marriage of Rely/Guarantee and Separation Logic. CONCUR 2007. https://doi.org/10.1007/978-3-540-74407-8_18 (continued) |  |
+| 01 Nov 2022 | Cancelled |  |
 | 25 Oct 2022 | Vafeiadis, V., Parkinson, M. (2007). A Marriage of Rely/Guarantee and Separation Logic. CONCUR 2007. https://doi.org/10.1007/978-3-540-74407-8_18 |  |
 | 18 Oct 2022 | Pengbo Yan and Toby Murray. 2021. SecRSL: security separation logic for C11 release-acquire concurrency. Proc. ACM Program. Lang. 5, OOPSLA, Article 99 (October 2021), 26 pages. https://doi.org/10.1145/3485476 | Pengbo |
 | 11 Oct 2022 | Viktor Vafeiadis and Chinmay Narayan. 2013. Relaxed separation logic: a program logic for C11 concurrency. In Proceedings of the 2013. OOPSLA '13. https://doi.org/10.1145/2509136.2509532 | Pengbo |
