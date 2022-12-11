@@ -4,8 +4,7 @@ In reverse chronological order.
 | --- | --- | --- |
 | 13 Dec 2022 | Conal Elliott. 2021. Symbolic and automatic differentiation of languages. Proc. ACM Program. Lang. 5, ICFP, Article 78 (August 2021), 18 pages. https://doi.org/10.1145/3473583 |  |
 | 06 Dec 2022 | Olivier Danvy and Mayer Goldberg. 2002. There and back again. ICFP '02. 230–234. https://doi.org/10.1145/581478.581500 | |
-| 29 Nov 2022 | Sections 1‒4 (inclusive) (equivalently, up to page 19) of
-  Timany, A., Krebbers, R., Dreyer, D., Birkedal, L. 2022. A Logical Approach to Type Soundness. Preprint. |  |
+| 29 Nov 2022 | Sections 1‒4 (inclusive) (equivalently, up to page 19) of Timany, A., Krebbers, R., Dreyer, D., Birkedal, L. 2022. A Logical Approach to Type Soundness. Preprint. |  |
 | 22 Nov 2022 | Dal Lago, U. (2022). Implicit computation complexity in higher-order programming languages: A Survey in Memory of Martin Hofmann. Mathematical Structures in Computer Science, 1-17. [doi.org/10.1017/S0960129521000505](x-webdoc://D72D4B3B-CA1B-4E66-81D4-F698BD56784E/doi.org/10.1017/S0960129521000505) |  |
 | 15 Nov 2022 | Owens, S., Reppy, J., & Turon, A. (2009). Regular-expression derivatives re-examined. Journal of Functional Programming, 19(2), 173-190. [doi.org/10.1017/S0956796808007090](x-webdoc://877D25F5-EFCB-4655-AD7F-201CD834C3FD/doi.org/10.1017/S0956796808007090) |  | 
 | 08 Nov 2022 | Vafeiadis, V., Parkinson, M. (2007). A Marriage of Rely/Guarantee and Separation Logic. CONCUR 2007. https://doi.org/10.1007/978-3-540-74407-8_18 (continued) |  |
