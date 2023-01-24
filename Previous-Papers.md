@@ -2,7 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 13 Dec 2022 | Conal Elliott. 2021. Symbolic and automatic differentiation of languages. Proc. ACM Program. Lang. 5, ICFP, Article 78 (August 2021), 18 pages. https://doi.org/10.1145/3473583 |  |
+| 24 Jan 2023 | Conal Elliott. 2021. Symbolic and automatic differentiation of languages. Proc. ACM Program. Lang. 5, ICFP, Article 78 (August 2021), 18 pages. https://doi.org/10.1145/3473583 |  |
+| 13 Dec 2022 | Talk.<br /> Title: Formal verification of an industrial OS micro-kernel: an experience report<br />   Abstract: <br />    This talk is about a project of formal verification of an OS micro-kernel I worked on a few years back: Which choices did we make? What were the challenges we faced? What lessons did we learn? And how it created the need to develop new kinds of static analyses. | Benoît Montagu |
 | 06 Dec 2022 | Olivier Danvy and Mayer Goldberg. 2002. There and back again. ICFP '02. 230–234. https://doi.org/10.1145/581478.581500 | |
 | 29 Nov 2022 | Sections 1‒4 (inclusive) (equivalently, up to page 19) of Timany, A., Krebbers, R., Dreyer, D., Birkedal, L. 2022. A Logical Approach to Type Soundness. Preprint. |  |
 | 22 Nov 2022 | Dal Lago, U. (2022). Implicit computation complexity in higher-order programming languages: A Survey in Memory of Martin Hofmann. Mathematical Structures in Computer Science, 1-17. [doi.org/10.1017/S0960129521000505](x-webdoc://D72D4B3B-CA1B-4E66-81D4-F698BD56784E/doi.org/10.1017/S0960129521000505) |  |
