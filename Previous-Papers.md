@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 07 Feb 2023 | Gordon, A.D. (1995). A Tutorial on Co-induction and Functional Programming. Functional Programming, Glasgow 1994. https://doi.org/10.1007/978-1-4471-3573-9_6 |  |
+| 31 Jan 2023 | Sections 1‒3 (inclusive) of Marshall, D., Vollmer, M., Orchard, D. (2022). Linearity and Uniqueness: An Entente Cordiale. ESOP 2022. https://doi.org/10.1007/978-3-030-99336-8_13 |  |
 | 24 Jan 2023 | Conal Elliott. 2021. Symbolic and automatic differentiation of languages. Proc. ACM Program. Lang. 5, ICFP, Article 78 (August 2021), 18 pages. https://doi.org/10.1145/3473583 |  |
 | 13 Dec 2022 | Talk.<br /> Title: Formal verification of an industrial OS micro-kernel: an experience report<br />   Abstract: <br />    This talk is about a project of formal verification of an OS micro-kernel I worked on a few years back: Which choices did we make? What were the challenges we faced? What lessons did we learn? And how it created the need to develop new kinds of static analyses. | Benoît Montagu |
 | 06 Dec 2022 | Olivier Danvy and Mayer Goldberg. 2002. There and back again. ICFP '02. 230–234. https://doi.org/10.1145/581478.581500 | |
