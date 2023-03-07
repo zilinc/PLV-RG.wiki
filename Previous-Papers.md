@@ -2,6 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 07 Mar 2023 |  The Runabout Inference-Ticket. A. N. Prior. Analysis, Volume 21, Issue 2, December 1960, Pages 38–39, https://doi.org/10.1093/analys/21.2.38 and Tonk, Plonk and Plink. Nuel D. Belnap. Analysis, Volume 22, Issue 6, June 1962, Pages 130–134, https://doi.org/10.1093/analys/22.6.130 |  |
+| 28 Feb 2023 | Dana Harrington, Uniqueness logic, Theoretical Computer Science, Volume 354, Issue 1, 2006, https://doi.org/10.1016/j.tcs.2005.11.006 |  |
+| 21 Feb 2023 | Levy, P.B. (1999). Call-by-Push-Value: A Subsuming Paradigm. TLCA 1999. https://doi.org/10.1007/3-540-48959-2_17 |  |
+| 14 Feb 2023 | Ben Lippmeier. Don’t Substitute Into Abstractions (Functional Pearl). Preprint. p1-6. |  |
 | 07 Feb 2023 | Gordon, A.D. (1995). A Tutorial on Co-induction and Functional Programming. Functional Programming, Glasgow 1994. https://doi.org/10.1007/978-1-4471-3573-9_6 |  |
 | 31 Jan 2023 | Sections 1‒3 (inclusive) of Marshall, D., Vollmer, M., Orchard, D. (2022). Linearity and Uniqueness: An Entente Cordiale. ESOP 2022. https://doi.org/10.1007/978-3-030-99336-8_13 |  |
 | 24 Jan 2023 | Conal Elliott. 2021. Symbolic and automatic differentiation of languages. Proc. ACM Program. Lang. 5, ICFP, Article 78 (August 2021), 18 pages. https://doi.org/10.1145/3473583 |  |
@@ -140,7 +144,7 @@ In reverse chronological order.
 | 14 Aug 2019 | Maximilian Algehed and Jean-Philippe Bernardy. 2019. Simple noninterference from parametricity. *Proc. ACM Program. Lang.* 3, ICFP, Article 89 (July 2019), 22 pages. DOI:https://doi.org/10.1145/3341693 |  |
 | 07 Aug 2019 | Lovas W., Pfenning F. (2009) Refinement Types as Proof Irrelevance. In: Curien PL. (eds) Typed Lambda Calculi and Applications. TLCA 2009. Lecture Notes in Computer Science, vol 5608. Springer, Berlin, Heidelberg. DOI=https://doi.org/10.1007/978-3-642-02273-9_13 |  |
 | 31 Jul 2019 | pages 1–26 of van Dalen, D. (preprint). Intuitionistic Logic. *The Blackwell Guide to Philosophical Logic*, L. Goble (Ed.). (obtained from [author's site](https://web.archive.org/web/20150222141423/http://www.phil.uu.nl/~dvdalen/articles/Blackwell(Dalen).pdf)) |  |
-| 24 Jul 2019 | Neil Tennant. 1994. Intuitionistic mathematics does not needex falso quodlibet. *Topoi, Vol. 13, No. 2*. pp.127–133. DOI=https://doi.org/10.1007/BF00763511 |  |
+| 24 Jul 2019 | Neil Tennant. 1994. Intuitionistic mathematics does not need ex falso quodlibet. *Topoi, Vol. 13, No. 2*. pp.127–133. DOI=https://doi.org/10.1007/BF00763511 |  |
 | 17 Jul 2019 | Andres Löh, Conor McBride, Wouter Swierstra. 2010. A Tutorial Implementation of a Dependently Typed Lambda Calculus. *Fundam. Inform. 102(2)*. pp. 177–207. DOI=http://dx.doi.org/10.3233/FI-2010-304 |  |
 | 10 Jul 2019 | Jay Earley. 1970. An efficient context-free parsing algorithm. *Commun. ACM* 13, 2 (February 1970), 94–102. DOI=http://dx.doi.org/10.1145/362007.362035 |  |
 | 03 Jul 2019 | Conor McBride. 2010. Outrageous but meaningful coincidences: dependent type-safe syntax and evaluation. In *Proceedings of the 6th ACM SIGPLAN workshop on Generic programming* (WGP '10). ACM, New York, NY, USA, 1–12. DOI:https://doi.org/10.1145/1863495.1863497 | Liam |
