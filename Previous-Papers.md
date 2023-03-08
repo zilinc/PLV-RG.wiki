@@ -2,8 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 14 Mar 2023 | Pimentel, E., Pereira, L.C. & de Paiva, V. An ecumenical notion of entailment. Synthese 198 (Suppl 22), 5391–5413 (2021).
- https://doi.org/10.1007/s11229-019-02226-5 |  |
+| 14 Mar 2023 | Pimentel, E., Pereira, L.C. & de Paiva, V. An ecumenical notion of entailment. Synthese 198 (Suppl 22), 5391–5413 (2021). https://doi.org/10.1007/s11229-019-02226-5 |  |
 | 07 Mar 2023 |  The Runabout Inference-Ticket. A. N. Prior. Analysis, Volume 21, Issue 2, December 1960, Pages 38–39, https://doi.org/10.1093/analys/21.2.38 and Tonk, Plonk and Plink. Nuel D. Belnap. Analysis, Volume 22, Issue 6, June 1962, Pages 130–134, https://doi.org/10.1093/analys/22.6.130 |  |
 | 28 Feb 2023 | Dana Harrington, Uniqueness logic, Theoretical Computer Science, Volume 354, Issue 1, 2006, https://doi.org/10.1016/j.tcs.2005.11.006 |  |
 | 21 Feb 2023 | Levy, P.B. (1999). Call-by-Push-Value: A Subsuming Paradigm. TLCA 1999. https://doi.org/10.1007/3-540-48959-2_17 |  |
