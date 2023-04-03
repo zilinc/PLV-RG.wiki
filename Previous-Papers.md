@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 04 Apr 2023 | ??? |  |
+| 28 Mar 2023 | Jean-Yves Girard. 1993. On the unity of logic. Annals of Pure and Applied Logic, Volume 59, Issue 3, https://doi.org/10.1016/0168-0072(93)90093-S |  |
+| 21 Mar 2023 | Henry DeYoung, Frank Pfenning. Data Layout from a Type-Theoretic Perspective. Electronic Notes in Theoretical Informatics and Computer Science, February 22, 2023, Volume 1. https://doi.org/10.46298/entics.10507 |  |
 | 14 Mar 2023 | Pimentel, E., Pereira, L.C. & de Paiva, V. An ecumenical notion of entailment. Synthese 198 (Suppl 22), 5391–5413 (2021). https://doi.org/10.1007/s11229-019-02226-5 |  |
 | 07 Mar 2023 |  The Runabout Inference-Ticket. A. N. Prior. Analysis, Volume 21, Issue 2, December 1960, Pages 38–39, https://doi.org/10.1093/analys/21.2.38 and Tonk, Plonk and Plink. Nuel D. Belnap. Analysis, Volume 22, Issue 6, June 1962, Pages 130–134, https://doi.org/10.1093/analys/22.6.130 |  |
 | 28 Feb 2023 | Dana Harrington, Uniqueness logic, Theoretical Computer Science, Volume 354, Issue 1, 2006, https://doi.org/10.1016/j.tcs.2005.11.006 |  |
