@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 16 May 2023 | Clarke, E., Grumberg, O., Jha, S., Lu, Y., Veith, H. (2000). Counterexample-Guided Abstraction Refinement . CAV 2000. LNCS 1855. https://doi.org/10.1007/10722167_15 |  |
+| 09 May 2023 | Pierre Wolper. 1986. Expressing interesting properties of programs in propositional temporal logic. POPL '86. https://doi.org/10.1145/512644.512661 |  |
 | 02 May 2023 | Cao, Q., Cuellar, S., Appel, A.W. (2017). Bringing Order to the Separation Logic Jungle. APLAS 2017. https://doi.org/10.1007/978-3-319-71237-6_10 |  |
 | 25 Apr 2023 | Cancelled. Public holiday. |  |
 | 18 Apr 2023 | Verifying memory safety: Integrating type and proof theory. | Selene |
