@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 06 Jun 2023 | Philip Wadler. 2003. A perttier printer. [The Fun of Programming](http://web.comlab.ox.ac.uk/oucl/research/areas/ap/fop/). Richard Bird's 60th Birthday Symposium. Oxford. (Original paper April 1997, revised March 1998.) |  |
+| 30 May 2023 | Conor McBride. 2008. Clowns to the left of me, jokers to the right (pearl): dissecting data structures. POPL '08. https://doi.org/10.1145/1328438.1328474 |  |
+| 23 May 2023 | Sections 1, 2, 4.3, 5.3, and 5.5 of Goranko, Valentin and Antje Rumberg, "Temporal Logic", The Stanford Encyclopedia of Philosophy (Summer 2022 Edition), Edward N. Zalta (ed.), URL: https://plato.stanford.edu/archives/sum2022/entries/logic-temporal/. |  |
 | 16 May 2023 | Clarke, E., Grumberg, O., Jha, S., Lu, Y., Veith, H. (2000). Counterexample-Guided Abstraction Refinement . CAV 2000. LNCS 1855. https://doi.org/10.1007/10722167_15 |  |
 | 09 May 2023 | Pierre Wolper. 1986. Expressing interesting properties of programs in propositional temporal logic. POPL '86. https://doi.org/10.1145/512644.512661 |  |
 | 02 May 2023 | Cao, Q., Cuellar, S., Appel, A.W. (2017). Bringing Order to the Separation Logic Jungle. APLAS 2017. https://doi.org/10.1007/978-3-319-71237-6_10 |  |
