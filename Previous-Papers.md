@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 26 Jul 2023 | Peter W. O’Hearn. 2020. Incorrectness Logic. Proc. ACM Program. Lang. 4, POPL, Article 10 (January 2020),
+32 pages. https://doi.org/10.1145/3371078 |  |
+| 18 Jul 2023 | D. Ahman, C. Fournet, C. Hriţcu, K. Maillard, A. Rastogi, and N. Swamy. 2017. Recalling a witness: foundations and applications of monotonic state. POPL 2018, 30 pages. https://doi.org/10.1145/3158153 |  |
 | 11 Jul 2023 | A. Bohannon, J.N. Foster, B.C. Pierce, A. Pilkiewicz, and A. Schmitt. 2008. Boomerang: resourceful lenses for string data. POPL '08. Association for Computing Machinery, New York, NY, USA, 407–419. https://doi.org/10.1145/1328438.1328487 |  |
 | 04 Jul 2023 | §1‒4 (inclusive) of Son Ho, Jonathan Protzenko. Aeneas: Rust Verification by Functional Translation. arXiv:2206.07185 [cs.PL]. DOI=https://doi.org/10.48550/arXiv.2206.07185 |  |
 | 27 Jun 2023 | §5 onwards of Yang, Z., Wu, N. (2022). Fantastic Morphisms and Where to Find Them. In: Komendantskaya, E. (eds) Mathematics of Program Construction. MPC 2022. Lecture Notes in Computer Science, vol 13544. Springer, Cham. https://doi.org/10.1007/978-3-031-16912-0_9 |  |
