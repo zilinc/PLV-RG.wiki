@@ -2,6 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 29 Aug 2023 | L. Kuper, A. Turon, N. Krishnaswami, and R. Newton. 2014. Freeze after writing: quasi-deterministic parallel programming with LVars. POPL '14. https://doi.org/10.1145/2535838.2535842 |  |
+| 22 Aug 2023 | Joseph M. Hellerstein and Peter Alvaro. 2020. Keeping CALM: when distributed consistency is easy. Commun. ACM 63, 9 (September 2020), 72–81. https://doi.org/10.1145/3369736 |  |
+| 15 Aug 2023 | Ruy Ley-Wild and Aleksandar Nanevski. 2013. Subjective auxiliary state for coarse-grained concurrency. POPL '13. https://doi.org/10.1145/2429069.2429134 |  |
+| 08 Aug 2023 | Chang, E., Manna, Z., Pnueli, A. (1992). Characterization of temporal property classes. In: Automata, Languages and Programming. ICALP 1992. https://doi.org/10.1007/3-540-55719-9_97 |  |
 | 01 Aug 2023 | Noam Zilberstein, Derek Dreyer, and Alexandra Silva. 2023. Outcome Logic: A Unifying Foundation for Correctness and Incorrectness Reasoning. Proc. ACM Program. Lang. 7, OOPSLA1, Article 93 (April 2023), 29 pages. https://doi.org/10.1145/3586045 |  |
 | 25 Jul 2023 | Peter W. O’Hearn. 2020. Incorrectness Logic. Proc. ACM Program. Lang. 4, POPL, Article 10 (January 2020), 32 pages. https://doi.org/10.1145/3371078 |  |
 | 18 Jul 2023 | D. Ahman, C. Fournet, C. Hriţcu, K. Maillard, A. Rastogi, and N. Swamy. 2017. Recalling a witness: foundations and applications of monotonic state. POPL 2018, 30 pages. https://doi.org/10.1145/3158153 |  |
