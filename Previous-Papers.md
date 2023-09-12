@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 19 Sep 2023 | Pierre-Marie Pédrot. 2014. A functional functional interpretation. CSL-LICS '14. Association for Computing Machinery, New York, NY, USA, Article 77, 1–10. https://doi.org/10.1145/2603088.2603094 |  |
+| 12 Sep 2023 | Michael Arntzenius and Neelakantan R. Krishnaswami. 2016. Datafun: a functional Datalog. ICFP 2016. pp. 214–227. https://doi.org/10.1145/2951913.2951948 |  |
+| 05 Sep 2023 | S. Ceri, G. Gottlob, L. Tanca. 1989. What you always wanted to know about Datalog (and never dared to ask). IEEE Transactions on Knowledge and Data Engineering. DOI:[doi.org/10.1109/69.43410](https://github.com/zilinc/PLV-RG/wiki/Previous-Papers/doi.org/10.1109/69.43410) |  |
 | 29 Aug 2023 | L. Kuper, A. Turon, N. Krishnaswami, and R. Newton. 2014. Freeze after writing: quasi-deterministic parallel programming with LVars. POPL '14. https://doi.org/10.1145/2535838.2535842 |  |
 | 22 Aug 2023 | Joseph M. Hellerstein and Peter Alvaro. 2020. Keeping CALM: when distributed consistency is easy. Commun. ACM 63, 9 (September 2020), 72–81. https://doi.org/10.1145/3369736 |  |
 | 15 Aug 2023 | Ruy Ley-Wild and Aleksandar Nanevski. 2013. Subjective auxiliary state for coarse-grained concurrency. POPL '13. https://doi.org/10.1145/2429069.2429134 |  |
