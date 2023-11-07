@@ -2,6 +2,12 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 07 Oct 2023 | D. Patterson, N. Mushtak, A. Wagner, and A. Ahmed. 2022. Semantic soundness for language interoperability. PLDI 2022. ACM, 609–624. https://doi.org/10.1145/3519939.3523703 |  |
+| 31 Oct 2023 | Chris Hathhorn, Chucky Ellison, and Grigore Roşu. 2015. Defining the undefinedness of C. PLDI '15. ACM, 336–345. https://doi.org/10.1145/2737924.2737979 |  |
+| 24 Oct 2023 | Cancelled due to the [CIS Doctoral Colloquiu](https://cis.unimelb.edu.au/colloquium/cisdc-2023) |  |
+| 17 Oct 2023 | Abdul Dakkak, Tom Wickham-Jones, and Wen-mei Hwu. 2020. The design and implementation of the wolfram language compiler. CGO 2020. ACM. https://doi.org/10.1145/3368826.3377913 |  |
+| 10 Oct 2023 | Carmine Abate, Arthur Azevedo de Amorim, Roberto Blanco, Ana Nora Evans, Guglielmo Fachini, Catalin Hritcu, Théo Laurent, Benjamin C. Pierce, Marco Stronati, and Andrew Tolmach. 2018. When Good Components Go Bad: Formally Secure Compilation Despite Dynamic Compromise. In Proceedings of the 2018 ACM SIGSAC Conference on Computer and Communications Security (CCS '18). Association for Computing Machinery, New York, NY, USA, 1351–1368. https://doi.org/10.1145/3243734.3243745 |  |
+| 03 Oct 2023 | Santosh Nagarakatte, Jianzhou Zhao, Milo M.K. Martin, and Steve Zdancewic. 2009. SoftBound: highly compatible and complete spatial memory safety for c. In Proceedings of the 30th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI '09). Association for Computing Machinery, New York, NY, USA, 245–258. https://doi.org/10.1145/1542476.1542504 |  |
 | 26 Sep 2023 | Thaïs Baudon, Gabriel Radanne, and Laure Gonnord. 2023. Bit-Stealing Made Legal: Compilation for Custom Memory Representations of Algebraic Data Types. Proc. ACM Program. Lang. 7, ICFP, Article 216 (August 2023), 34 pages. https://doi.org/10.1145/3607858 |  |
 | 19 Sep 2023 | Pierre-Marie Pédrot. 2014. A functional functional interpretation. CSL-LICS '14. Association for Computing Machinery, New York, NY, USA, Article 77, 1–10. https://doi.org/10.1145/2603088.2603094 |  |
 | 12 Sep 2023 | Michael Arntzenius and Neelakantan R. Krishnaswami. 2016. Datafun: a functional Datalog. ICFP 2016. pp. 214–227. https://doi.org/10.1145/2951913.2951948 |  |
