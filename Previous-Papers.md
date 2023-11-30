@@ -2,6 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 05 Dec 2023 | Edsger W. Dijkstra. 1975. Guarded commands, nondeterminacy and formal derivation of programs. Commun. ACM 18, 8 (August 1975), 453–457. http://doi.org/10.1145/360933.360975 |  |
+| 28 Nov 2023 | Floyd, Robert W. 1967. Assigning Meaning to Programs. Mathematical Aspects of Computer Science (Proceedings of a Symposium in Applied Mathematics) (ed. J. T. Schwarz), Volume 19, American Mathematical Society. pp. 19–32. doi: https://doi.org/10.1090/psapm/019 <br> [Carroll Morgan annotated copy](https://www.cse.unsw.edu.au/~cs6721/2021T2/Web/Private2021/Floyd%20---%20Assigning%20Meanings%20to%20Programs%20A.pdf) |  |
+| 21 Oct 2023 | F. L. Morris and C. B. Jones. An Early Program Proof by Alan Turing. Annals of the History of Computing, vol. 6, no. 2, pp. 139-143. April-June 1984. [doi.org/10.1109/MAHC.1984.10017](doi.org/10.1109/MAHC.1984.10017) | |
+| 14 Oct 2023 | Urban, C. Nominal Techniques in Isabelle/HOL. J Autom Reasoning 40, 327–356 (2008). https://doi.org/10.1007/s10817-008-9097-2 |  |
 | 07 Oct 2023 | D. Patterson, N. Mushtak, A. Wagner, and A. Ahmed. 2022. Semantic soundness for language interoperability. PLDI 2022. ACM, 609–624. https://doi.org/10.1145/3519939.3523703 |  |
 | 31 Oct 2023 | Chris Hathhorn, Chucky Ellison, and Grigore Roşu. 2015. Defining the undefinedness of C. PLDI '15. ACM, 336–345. https://doi.org/10.1145/2737924.2737979 |  |
 | 24 Oct 2023 | Cancelled due to the [CIS Doctoral Colloquium](https://cis.unimelb.edu.au/colloquium/cisdc-2023) |  |
