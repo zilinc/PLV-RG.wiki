@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 19 Dec 2023 | Al Bessey, Ken Block, Ben Chelf, Andy Chou, Bryan Fulton, Seth Hallem, Charles Henri-Gros, Asya Kamsky, Scott McPeak, and Dawson Engler. 2010. A few billion lines of code later: using static analysis to find bugs in the real world. Commun. ACM 53, 2 (February 2010), 66–75. [https://doi.org/10.1145/1646353.1646374](https://dl.acm.org/doi/10.1145/1646353.1646374) |  |
+| 12 Dec 2023 | Brandon Hewer and Graham Hutton. 2024. Quotient Haskell: Lightweight Quotient Types for All. Proc. ACM Program. Lang. 1, POPL, Article 1 (January 2024), 31 pages. |  |
 | 05 Dec 2023 | Edsger W. Dijkstra. 1975. Guarded commands, nondeterminacy and formal derivation of programs. Commun. ACM 18, 8 (August 1975), 453–457. http://doi.org/10.1145/360933.360975 |  |
 | 28 Nov 2023 | Floyd, Robert W. 1967. Assigning Meaning to Programs. Mathematical Aspects of Computer Science (Proceedings of a Symposium in Applied Mathematics) (ed. J. T. Schwarz), Volume 19, American Mathematical Society. pp. 19–32. doi: https://doi.org/10.1090/psapm/019 <br> [Carroll Morgan annotated copy](https://www.cse.unsw.edu.au/~cs6721/2021T2/Web/Private2021/Floyd%20---%20Assigning%20Meanings%20to%20Programs%20A.pdf) |  |
 | 21 Oct 2023 | F. L. Morris and C. B. Jones. An Early Program Proof by Alan Turing. Annals of the History of Computing, vol. 6, no. 2, pp. 139-143. April-June 1984. [doi.org/10.1109/MAHC.1984.10017](doi.org/10.1109/MAHC.1984.10017) | |
