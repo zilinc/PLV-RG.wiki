@@ -1,7 +1,6 @@
 | Paper | Added By | Added On |
 | --- | --- | --- |
 | Filip Sieczkowski, Sergei Stepanenko, Jonathan Sterling, Lars Birkedal. 2024. The Essence of Generalized Algebraic Data Types. POPL'24 | Zilin | 2023-12-05 |
-| Brandon Hewer and Graham Hutton. 2024. Quotient Haskell: Lightweight Quotient Types for All. Proc. ACM Program. Lang. 1, POPL, Article 1 (January 2024), 31 pages. | Zilin | 2023-12-05 |
 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP, Article 114 (August 2019), 23 pages. https://doi.org/10.1145/3341718 | Vincent | 2023-11-27 |
 | Zohar Manna and Richard Waldinger. 1980. A Deductive Approach to Program Synthesis. ACM Trans. Program. Lang. Syst. 2, 1 (Jan. 1980), 90–121. https://doi.org/10.1145/357084.357090 | Zilin |
 | Shayan Najd, Sam Lindley, Josef Svenningsson, and Philip Wadler. 2016. Everything old is new again: quoted domain-specific languages. In Proceedings of the 2016 ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation (PEPM '16). Association for Computing Machinery, New York, NY, USA, 25–36. DOI:https://doi.org/10.1145/2847538.2847541 | Zilin |
