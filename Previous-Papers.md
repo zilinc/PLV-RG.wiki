@@ -2,7 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 06Feb 2024 | Cousot, P. (2001). Abstract Interpretation Based Formal Methods and Future Challenges. In: Wilhelm, R. (eds) Informatics. Lecture Notes in Computer Science, vol 2000. Springer, Berlin, Heidelberg. https://doi.org/10.1007/3-540-44577-3_10 |  |
+| 06 Feb 2024 | Cousot, P. (2001). Abstract Interpretation Based Formal Methods and Future Challenges. In: Wilhelm, R. (eds) Informatics. Lecture Notes in Computer Science, vol 2000. Springer, Berlin, Heidelberg. https://doi.org/10.1007/3-540-44577-3_10 |  |
 | 30 Jan 2024 | N. Halbwachs. A synchronous language at work: the story of Lustre. Proceedings. Second ACM and IEEE International Conference on Formal Methods and Models for Co-Design, 2005. MEMOCODE '05., Verona, Italy, 2005, pp. 3-11, [https://doi.org/10.1109/MEMCOD.2005.1487884](https://doi.org/10.1109/MEMCOD.2005.1487884) |  |
 | 23 Jan 2024 | Patrick Baudin, François Bobot, David Bühler, Loïc Correnson, Florent Kirchner, Nikolai Kosmatov, André Maroneze, Valentin Perrelle, Virgile Prevosto, Julien Signoles, and Nicky Williams. 2021. The dogged pursuit of bug-free C programs: the Frama-C software analysis platform. Commun. ACM 64, 8 (August 2021), 56–68. [https://doi.org/10.1145/3470569](https://doi.org/10.1145/3470569) |  |
 | 19 Dec 2023 | Al Bessey, Ken Block, Ben Chelf, Andy Chou, Bryan Fulton, Seth Hallem, Charles Henri-Gros, Asya Kamsky, Scott McPeak, and Dawson Engler. 2010. A few billion lines of code later: using static analysis to find bugs in the real world. Commun. ACM 53, 2 (February 2010), 66–75. [https://doi.org/10.1145/1646353.1646374](https://dl.acm.org/doi/10.1145/1646353.1646374) |  |
