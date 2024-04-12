@@ -2,6 +2,16 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 09 Apr 2024 | Dang, HH. (2014). Abstract Dynamic Frames. RAMICS 2014. LNCS vol 8428. Springer, Cham. https://doi.org/10.1007/978-3-319-06251-8_10 |  |
+| 02 Apr 2024 | Uni Melb holiday |  |
+| 26 Mar 2024 | Giuseppe Castagna, Victor Lanvin, Tommaso Petrucciani, and Jeremy G. Siek. 2019. Gradual typing: a new perspective. Proc. ACM Program. Lang. 3, POPL, Article 16 (January 2019), 32 pages. https://doi.org/10.1145/3290329 |  |
+| 19 Mar 2024 | No RG |  |
+| 12 Mar 2024 | Cyrus Omar, Ian Voysey, Michael Hilton, Joshua Sunshine, Claire Le Goues, Jonathan Aldrich, and Matthew A. Hammer. Toward Semantic Foundations for Program Editors. SNAPL 2017. LIPIcs, Volume 71, pp. 11:1-11:12
+https://doi.org/10.4230/LIPIcs.SNAPL.2017.11 |  |
+| 05 Mar 2024 | Daniel Marshall, Dominic Orchard. Functional Ownership through Fractional Uniqueness. [arXiv:2310.18166](https://arxiv.org/abs/2310.18166) [cs.PL] |  |
+| 27 Feb 2024 | J. Lee, Y. Kim, Y. Song, C-K. Hur, S. Das, D. Majnemer, J. Regehr, and N. P. Lopes. 2017. Taming undefined behavior in LLVM. In Proceedings of the 38th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI 2017). Association for Computing Machinery, New York, NY, USA, 633–647. https://doi.org/10.1145/3062341.3062343 |  |
+| 20 Feb 2024 | Andreas Lööw. 2021. Lutsig: a verified Verilog compiler for verified circuit development. In Proceedings of the 10th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2021). Association for Computing Machinery, New York, NY, USA, 46–60. https://doi.org/10.1145/3437992.3439916 |  |
+| 13 Feb 2024 | Emily First, Markus Rabe, Talia Ringer, and Yuriy Brun. 2023. Baldur: Whole-Proof Generation and Repair with Large Language Models. ESEC/FSE 2023. Association for Computing Machinery, New York, NY, USA, 1229–1241. https://doi.org/10.1145/3611643.3616243 |  |
 | 06 Feb 2024 | Cousot, P. (2001). Abstract Interpretation Based Formal Methods and Future Challenges. In: Wilhelm, R. (eds) Informatics. Lecture Notes in Computer Science, vol 2000. Springer, Berlin, Heidelberg. https://doi.org/10.1007/3-540-44577-3_10 |  |
 | 30 Jan 2024 | N. Halbwachs. A synchronous language at work: the story of Lustre. Proceedings. Second ACM and IEEE International Conference on Formal Methods and Models for Co-Design, 2005. MEMOCODE '05., Verona, Italy, 2005, pp. 3-11, [https://doi.org/10.1109/MEMCOD.2005.1487884](https://doi.org/10.1109/MEMCOD.2005.1487884) |  |
 | 23 Jan 2024 | Patrick Baudin, François Bobot, David Bühler, Loïc Correnson, Florent Kirchner, Nikolai Kosmatov, André Maroneze, Valentin Perrelle, Virgile Prevosto, Julien Signoles, and Nicky Williams. 2021. The dogged pursuit of bug-free C programs: the Frama-C software analysis platform. Commun. ACM 64, 8 (August 2021), 56–68. [https://doi.org/10.1145/3470569](https://doi.org/10.1145/3470569) |  |
