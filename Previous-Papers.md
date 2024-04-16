@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 16 Apr 2024 | Sections 1‒4 (inclusive) of Aleksandar Nanevski, Frank Pfenning, and Brigitte Pientka. 2008. Contextual modal type theory. ACM Trans. Comput. Logic 9, 3, Article 23 (June 2008), 49 pages. https://doi.org/10.1145/1352582.1352591 |  |
 | 09 Apr 2024 | Dang, HH. (2014). Abstract Dynamic Frames. RAMICS 2014. LNCS vol 8428. Springer, Cham. https://doi.org/10.1007/978-3-319-06251-8_10 |  |
 | 02 Apr 2024 | Uni Melb holiday |  |
 | 26 Mar 2024 | Giuseppe Castagna, Victor Lanvin, Tommaso Petrucciani, and Jeremy G. Siek. 2019. Gradual typing: a new perspective. Proc. ACM Program. Lang. 3, POPL, Article 16 (January 2019), 32 pages. https://doi.org/10.1145/3290329 |  |
