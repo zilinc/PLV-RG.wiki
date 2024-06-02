@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 28 May 2024 | Cancelled as many travelling to FM workshop |  |
 | 21 May 2024 | Xuejun Yang, Yang Chen, Eric Eide, and John Regehr. 2011. Finding and understanding bugs in C compilers. PLDI 2011. Association for Computing Machinery, New York, NY, USA, 283–294. https://doi.org/10.1145/1993498.1993532 |  |
 | 14 May 2024 | Nick Benton. 2004. Simple relational correctness proofs for static analyses and program transformations. POPL '04. Association for Computing Machinery, New York, NY, USA, 14–25. https://doi.org/10.1145/964001.964003 |  |
 | 07 May 2024 | Matija Pretnar. An Introduction to Algebraic Effects and Handlers. Invited tutorial paper, ENTCS, Volume 319, 2015, Pages 19-35, ISSN 1571-0661, https://doi.org/10.1016/j.entcs.2015.12.003. |  |
