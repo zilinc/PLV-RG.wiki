@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 18 Jun 2024 | Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, and John Regehr. 2021. Alive2: bounded translation validation for LLVM. PLDI 2021. ACM, 65–79. https://doi.org/10.1145/3453483.3454030 |  |
+| 11 Jun 2024 | Jean Honorio Carillo. Learning Causal Networks: Identifiability, Certifiable Correctness and Efficient Algorithms | talk presented by Jean Honorio Carillo |
+| 04 Jun 2024 | Roderick Chapman, Claire Dross, Stuart Matthews, and Yannick Moy. 2024. Co-Developing Programs and Their Proof of Correctness. Commun. ACM 67, 3 (March 2024), 84–94. https://doi.org/10.1145/3624728 |  |
 | 28 May 2024 | Cancelled as many travelling to FM workshop |  |
 | 21 May 2024 | Xuejun Yang, Yang Chen, Eric Eide, and John Regehr. 2011. Finding and understanding bugs in C compilers. PLDI 2011. Association for Computing Machinery, New York, NY, USA, 283–294. https://doi.org/10.1145/1993498.1993532 |  |
 | 14 May 2024 | Nick Benton. 2004. Simple relational correctness proofs for static analyses and program transformations. POPL '04. Association for Computing Machinery, New York, NY, USA, 14–25. https://doi.org/10.1145/964001.964003 |  |
