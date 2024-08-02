@@ -2,6 +2,13 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 06 Aug 2024 |  §4.2 The CYK Parsing Method of Dick Grune, Ceriel J. H. Jacobs. 2007. Parsing Techniques: A Practical Guide. Springer-Verlag New York. ISBN=978-0-387-68954-8. DOI=https://doi.org/10.1007/978-0-387-68954-8 |  |
+| 30 Jul 2024 | Sections 2‒3 (inclusive) of Chapter 4, Dirk van Dalen, Intuitionistic Logic, of Handbook of Philosophical Logic, Volume III: Alternatives to Classical Logic. 1986. Editors: Dov M. Gabbay, Franz Guenthner. Springer Science & Business Media, 2013. ISBN:9400952031. https://doi.org/10.1007/978-94-009-5203-4 |  |
+| 25 Jun 2024 | Sections 1‒2 (inclusive) of Chapter 4, Dirk van Dalen, Intuitionistic Logic, of Handbook of Philosophical Logic, Volume III: Alternatives to Classical Logic. 1986. Editors: Dov M. Gabbay, Franz Guenthner. Springer Science & Business Media, 2013. ISBN:9400952031. https://doi.org/10.1007/978-94-009-5203-4 |  |
+| 16 Jul 2024 | Jay Earley. 1970. An efficient context-free parsing algorithm. Commun. ACM 13, 2 (Feb 1970), 94–102. https://doi.org/10.1145/362007.362035 |  |
+| 09 Jul 2024 | Section §5 and onwards of Wickerson, J., Dodds, M., Parkinson, M. 2010. Explicit Stabilisation for Modular Rely-Guarantee Reasoning. ESOP 2010. https://doi.org/10.1007/978-3-642-11957-6_32 |  |
+| 02 Jul 2024 | Wickerson, J., Dodds, M., Parkinson, M. 2010. Explicit Stabilisation for Modular Rely-Guarantee Reasoning. ESOP 2010. https://doi.org/10.1007/978-3-642-11957-6_32 |  |
+| 25 Jun 2024 | Z. Paraskevopoulou, M. Fitzgibbons, M. Thalakottur, N. Mushtak, J. S. Mazur, A. Ahmed. RichWasm: Bringing Safe, Fine-Grained, Shared-Memory Interoperability Down to WebAssembly. https://dl.acm.org/doi/10.1145/3656444 |  |
 | 18 Jun 2024 | Nuno P. Lopes, Juneyoung Lee, Chung-Kil Hur, Zhengyang Liu, and John Regehr. 2021. Alive2: bounded translation validation for LLVM. PLDI 2021. ACM, 65–79. https://doi.org/10.1145/3453483.3454030 |  |
 | 11 Jun 2024 | Jean Honorio Carillo. Learning Causal Networks: Identifiability, Certifiable Correctness and Efficient Algorithms | talk presented by Jean Honorio Carillo |
 | 04 Jun 2024 | Roderick Chapman, Claire Dross, Stuart Matthews, and Yannick Moy. 2024. Co-Developing Programs and Their Proof of Correctness. Commun. ACM 67, 3 (March 2024), 84–94. https://doi.org/10.1145/3624728 |  |
