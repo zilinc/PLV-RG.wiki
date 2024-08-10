@@ -2,18 +2,18 @@
 
 ## Introduction
 
-Welcome to the Programming Languages and Verification (PL&V) reading group.  The aim of this group is to provide a forum to read and discuss papers on topics such as proof theory, functional programming, type theory, and program verification (see our suggested and past papers if you want more of an idea of what we read). We currently alternate between paper reading and formalisation presentations. The latter allows RG members to demonstrate their own formalisation work in various theorem provers, or to get some hands-on experience with theorem proving. We previously [formalised](https://github.com/zilinc/PLV-RG/blob/master/Imp.v) a simple language in Coq following a text book.
+Welcome to the Programming Languages and Verification (PL&V) reading group.  The aim of this group is to provide a forum to read and discuss papers on topics such as proof theory, functional programming, type theory, and program verification (see our suggested and past papers if you want to get an idea of what we read). We typically read and discuss one academic paper each week, while occasionally we use the time slot to host seminars or to give practice talks. In the past, we have also [formalised](https://github.com/zilinc/PLV-RG/blob/master/Imp.v) a simple language in Coq following a text book in the reading group session.
 
 The basic mechanics/rules are:
 
-  * At each meeting we review and discuss a paper, or a member presents a formalisation in a theorem prover, or we work on a formalisation together in a theorem prover.
+  * At each meeting we review and discuss a paper.
   * Please try to read the paper beforehand. The more people who have read the paper, the more interesting discussion we can have.
   * If you come across an interesting paper, please add it to the list of suggested papers.
 
 
 **When:** Friday 2pm--3pm AEDT
 
-**Where:** _HIDDEN_
+**Where:** Physically in UoMelb and virtually on Zoom (join the mailing list and slack to see the announced location).
 
 **Who:** Anyone interested!
 
