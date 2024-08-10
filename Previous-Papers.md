@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 16 Aug 2024 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP, Article 114 (August 2019), 23 pages. https://doi.org/10.1145/3341718 |  |
 | 06 Aug 2024 |  §4.2 The CYK Parsing Method of Dick Grune, Ceriel J. H. Jacobs. 2007. Parsing Techniques: A Practical Guide. Springer-Verlag New York. ISBN=978-0-387-68954-8. DOI=https://doi.org/10.1007/978-0-387-68954-8 |  |
 | 30 Jul 2024 | Sections 2‒3 (inclusive) of Chapter 4, Dirk van Dalen, Intuitionistic Logic, of Handbook of Philosophical Logic, Volume III: Alternatives to Classical Logic. 1986. Editors: Dov M. Gabbay, Franz Guenthner. Springer Science & Business Media, 2013. ISBN:9400952031. https://doi.org/10.1007/978-94-009-5203-4 |  |
 | 25 Jun 2024 | Sections 1‒2 (inclusive) of Chapter 4, Dirk van Dalen, Intuitionistic Logic, of Handbook of Philosophical Logic, Volume III: Alternatives to Classical Logic. 1986. Editors: Dov M. Gabbay, Franz Guenthner. Springer Science & Business Media, 2013. ISBN:9400952031. https://doi.org/10.1007/978-94-009-5203-4 |  |
