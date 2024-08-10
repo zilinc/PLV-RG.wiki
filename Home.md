@@ -11,7 +11,7 @@ The basic mechanics/rules are:
   * If you come across an interesting paper, please add it to the list of suggested papers.
 
 
-**When:** Friday 2pm--3pm AEDT
+**When:** Friday 2pm--3pm Melbourne local time.
 
 **Where:** Physically in UoMelb and virtually on Zoom (join the mailing list and slack to see the announced location).
 
