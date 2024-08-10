@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to the Programming Languages and Verification (PL&V) reading group.  The aim of this group is to provide a forum to read and discuss papers on topics such as proof theory, functional programming, type theory, and program verification (see our suggested and past papers if you want to get an idea of what we read). We typically read and discuss one academic paper each week, while occasionally we use the time slot to host seminars or to give practice talks. In the past, we have also [formalised](https://github.com/zilinc/PLV-RG/blob/master/Imp.v) a simple language in Coq following a text book in the reading group session.
+Welcome to the Programming Languages and Verification (PL&V) reading group. The aim of this group is to provide a forum to read and discuss papers on topics such as proof theory, functional programming, type theory, and program verification (see our suggested and past papers if you want to get an idea of what we read). Members of the reading group include researchers (and CompSci and other disciplines), practitioners, students and hobbyists. We typically read and discuss one academic paper each week, while occasionally we use the time slot to host seminars or to give practice talks. In the past, we have also [formalised](https://github.com/zilinc/PLV-RG/blob/master/Imp.v) a simple language in Coq following a text book in the reading group session.
 
 The basic mechanics/rules are:
 
