@@ -3,7 +3,7 @@ In reverse chronological order.
 | Date | Paper | Presented By |
 | --- | --- | --- |
 | 04 Oct 2024 | Continuing [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
-| 27 Sep 2024 | Publish holiday at UoMelb. No RG. |  |
+| 27 Sep 2024 | Public holiday at UoMelb. No RG. |  |
 | 20 Sep 2024 | [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
 | 13 Sep 2024 | Christopher Pulte, Dhruv C. Makwana, Thomas Sewell, Kayvan Memarian, Peter Sewell, and Neel Krishnaswami. 2023. CN: Verifying Systems C Code with Separation-Logic Refinement Types. https://dl.acm.org/doi/10.1145/3571194. |  |
 | 06 Sep 2024 | Talk: A Generalised Union of Rely-Guarantee and Separation Logic Using Permission Algebras. <br>Associated paper: Vincent Jackson, Toby Murray, and Christine Rizkallah. A Generalised Union of Rely-Guarantee and Separation Logic Using Permission Algebras. In 15th International Conference on Interactive Theorem Proving (ITP 2024). Leibniz International Proceedings in Informatics (LIPIcs), Volume 309, pp. 23:1-23:16, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2024) https://doi.org/10.4230/LIPIcs.ITP.2024.23 | Vincent |
