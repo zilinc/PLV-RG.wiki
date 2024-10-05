@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 11 Oct 2024 | Talk by Aaron Bembenek. Making Formulog Fast: An Argument for Unconventional Datalog Evaluation. <br>There is an associated paper: Aaron Bembenek, Michael Greenberg, Steven Chong. Making Formulog Fast: An Argument for Unconventional Datalog Evaluation. To appear: OOPSLA 2024. | Aaron Bembenek |
 | 04 Oct 2024 | Continuing [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
 | 27 Sep 2024 | Public holiday at UoMelb. No RG. |  |
 | 20 Sep 2024 | [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
