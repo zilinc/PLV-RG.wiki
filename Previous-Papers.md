@@ -2,6 +2,13 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 04 Oct 2024 | Continuing [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
+| 27 Sep 2024 | Publish holiday at UoMelb. No RG. |  |
+| 20 Sep 2024 | [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
+| 13 Sep 2024 | Christopher Pulte, Dhruv C. Makwana, Thomas Sewell, Kayvan Memarian, Peter Sewell, and Neel Krishnaswami. 2023. CN: Verifying Systems C Code with Separation-Logic Refinement Types. https://dl.acm.org/doi/10.1145/3571194. |  |
+| 06 Sep 2024 | Talk: A Generalised Union of Rely-Guarantee and Separation Logic Using Permission Algebras. <br>Associated paper: Vincent Jackson, Toby Murray, and Christine Rizkallah. A Generalised Union of Rely-Guarantee and Separation Logic Using Permission Algebras. In 15th International Conference on Interactive Theorem Proving (ITP 2024). Leibniz International Proceedings in Informatics (LIPIcs), Volume 309, pp. 23:1-23:16, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2024) https://doi.org/10.4230/LIPIcs.ITP.2024.23 | Vincent |
+| 30 Aug 2024 | Viktor Vafeiadis. 2011. Concurrent Separation Logic and Operational Semantics. Electronic Notes in Theoretical Computer Science, Volume 276, 2011. Pages 335-351. ISSN 1571-0661. https://doi.org/10.1016/j.entcs.2011.09.029. |  |
+| 23 Aug 2024 | Nils Anders Danielsson, John Hughes, Patrik Jansson, and Jeremy Gibbons. 2006. Fast and loose reasoning is morally correct. In Conference record of the 33rd ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '06). Association for Computing Machinery, New York, NY, USA, 206–217. https://doi.org/10.1145/1111037.1111056 |  |
 | 16 Aug 2024 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP, Article 114 (August 2019), 23 pages. https://doi.org/10.1145/3341718 |  |
 | 06 Aug 2024 |  §4.2 The CYK Parsing Method of Dick Grune, Ceriel J. H. Jacobs. 2007. Parsing Techniques: A Practical Guide. Springer-Verlag New York. ISBN=978-0-387-68954-8. DOI=https://doi.org/10.1007/978-0-387-68954-8 |  |
 | 30 Jul 2024 | Sections 2‒3 (inclusive) of Chapter 4, Dirk van Dalen, Intuitionistic Logic, of Handbook of Philosophical Logic, Volume III: Alternatives to Classical Logic. 1986. Editors: Dov M. Gabbay, Franz Guenthner. Springer Science & Business Media, 2013. ISBN:9400952031. https://doi.org/10.1007/978-94-009-5203-4 |  |
