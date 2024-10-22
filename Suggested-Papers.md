@@ -1,5 +1,6 @@
-| Paper | Added By | Added On |
+| Paper | Suggested By | Added On |
 | --- | --- | --- |
+| Liu, J. et al. (2019). [Formal Verification of Quantum Algorithms Using Quantum Hoare Logic](https://doi.org/10.1007/978-3-030-25543-5_12) | Christine | 2024-10-22 |
 | Filip Sieczkowski, Sergei Stepanenko, Jonathan Sterling, Lars Birkedal. 2024. The Essence of Generalized Algebraic Data Types. POPL'24 | Zilin | 2023-12-05 |
 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP, Article 114 (August 2019), 23 pages. https://doi.org/10.1145/3341718 | Vincent | 2023-11-27 |
 | Zohar Manna and Richard Waldinger. 1980. A Deductive Approach to Program Synthesis. ACM Trans. Program. Lang. Syst. 2, 1 (Jan. 1980), 90–121. https://doi.org/10.1145/357084.357090 | Zilin |
