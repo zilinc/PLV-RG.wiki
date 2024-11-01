@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 01 Nov 2024 | Mercury: an efficient purely declarative logic programming language. Zoltan Somogyi, Fergus Henderson and Thomas Conway. Proceedings of the Australian Computer Science Conference, Glenelg, Australia, February 1995, pages 499-512. |  |
+| 25 Oct 2024 | Alejandro Russo. 2015. Functional pearl: two can keep a secret, if one of them uses Haskell. ICFP 2015. Association for Computing Machinery, New York, NY, USA, 280–288. https://doi.org/10.1145/2784731.2784756 |  |
+| 18 Oct 2024 | A. Chudnov, G. Kuan and D. A. Naumann. Information Flow Monitoring as Abstract Interpretation for Relational Logic. 2014 IEEE 27th Computer Security Foundations Symposium, Vienna, Austria, 2014. pp. 48-62, https://doi.org/10.1109/CSF.2014.12 |  |
 | 11 Oct 2024 | Talk by Aaron Bembenek. Making Formulog Fast: An Argument for Unconventional Datalog Evaluation. <br>There is an associated paper: Aaron Bembenek, Michael Greenberg, Steven Chong. Making Formulog Fast: An Argument for Unconventional Datalog Evaluation. To appear: OOPSLA 2024. | Aaron Bembenek |
 | 04 Oct 2024 | Continuing [Cartesian Closed Categories and the Simply Typed Lambda Calculus](https://1lab.dev/Cat.CartesianClosed.Lambda.html#simply-typed-lambda-calculus). |  |
 | 27 Sep 2024 | Public holiday at UoMelb. No RG. |  |
