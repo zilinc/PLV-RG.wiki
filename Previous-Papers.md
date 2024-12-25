@@ -2,6 +2,12 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 13 Dec 2024 | Luyu Cheng and Lionel Parreaux. 2024. The Ultimate Conditional Syntax. Proc. ACM Program. Lang. 8, OOPSLA2, Article 306 (October 2024), 30 pages. https://doi.org/10.1145/3689746 |  |
+| 06 Dec 2024 | Presentation: Adventures in Learning, Proving, Instantiation and Synthesis. Abstract: https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_3 | Joseph Urban |
+| 29 Nov 2024 | Presentation: Efficient interval reasoning for floating-point arithmetic. (part 2) | Mak Nazecic-Andrlon |
+| 22 Nov 2024 | Presentation: Efficient interval reasoning for floating-point arithmetic. (part 1) Thesis: https://minerva-access.unimelb.edu.au/items/0f918540-6c84-4d2c-b384-010ca69f2566/full | Mak Nazecic-Andrlon |
+| 15 Nov 2024 | Son Ho, Aymeric Fromherz, and Jonathan Protzenko. 2024. Sound Borrow-Checking for Rust via Symbolic Semantics. Proc. ACM Program. Lang. 8, ICFP, Article 251 (August 2024), 29 pages. https://doi.org/10.1145/3674640 |  |
+| 08 Nov 2024 | Ali Assaf, Guillaume Burel. Translating HOL to Dedukti. Fourth Workshop on Proof eXchange for Theorem Proving, PxTP'15, Aug 2015, Berlin, Germany. pp.74-88, [⟨10.4204/EPTCS.186.8⟩](https://dx.doi.org/10.4204/EPTCS.186.8). [⟨hal-01097412v2⟩](https://hal.science/hal-01097412v2) |  |
 | 01 Nov 2024 | Mercury: an efficient purely declarative logic programming language. Zoltan Somogyi, Fergus Henderson and Thomas Conway. Proceedings of the Australian Computer Science Conference, Glenelg, Australia, February 1995, pages 499-512. |  |
 | 25 Oct 2024 | Alejandro Russo. 2015. Functional pearl: two can keep a secret, if one of them uses Haskell. ICFP 2015. Association for Computing Machinery, New York, NY, USA, 280–288. https://doi.org/10.1145/2784731.2784756 |  |
 | 18 Oct 2024 | A. Chudnov, G. Kuan and D. A. Naumann. Information Flow Monitoring as Abstract Interpretation for Relational Logic. 2014 IEEE 27th Computer Security Foundations Symposium, Vienna, Austria, 2014. pp. 48-62, https://doi.org/10.1109/CSF.2014.12 |  |
