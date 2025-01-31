@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 07 Feb 2025 |  Dongjun Youn, Wonho Shin, Jaehyun Lee, Sukyoung Ryu, Joachim Breitner, Philippa Gardner, Sam Lindley, Matija Pretnar, Xiaojia Rao, Conrad Watt, and Andreas Rossberg. 2024. Bringing the WebAssembly Standard up to Speed with SpecTec. Proc. ACM Program. Lang. 8, PLDI, Article 210 (June 2024), 26 pages. https://doi.org/10.1145/3656440 |  |
+| 31 Jan 2025 | Alexander Bentkamp, Jasmin Blanchette, Visa Nummelin, Sophie Tourret, Petar Vukmirović, and Uwe Waldmann. 2023. Mechanical Mathematicians. Commun. ACM 66, 4 (April 2023), 80–90. https://doi.org/10.1145/3557998 |  |
+| 24 Jan 2025 | Aïna Linn Georges, Benjamin Peters, Laila Elbeheiry, Leo White, Stephen Dolan, Richard A. Eisenberg, Chris Casinghino, François Pottier, and Derek Dreyer. 2025. Data Race Freedom à la Mode. Proc. ACM Program. Lang. 9, POPL, Article 23 (January 2025), 31 pages. https://doi.org/10.1145/3704859 |  |
 | 13 Dec 2024 | Luyu Cheng and Lionel Parreaux. 2024. The Ultimate Conditional Syntax. Proc. ACM Program. Lang. 8, OOPSLA2, Article 306 (October 2024), 30 pages. https://doi.org/10.1145/3689746 |  |
 | 06 Dec 2024 | Presentation: Adventures in Learning, Proving, Instantiation and Synthesis. Abstract: https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_3 | Joseph Urban |
 | 29 Nov 2024 | Presentation: Efficient interval reasoning for floating-point arithmetic. (part 2) | Mak Nazecic-Andrlon |
