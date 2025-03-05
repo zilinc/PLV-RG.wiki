@@ -2,7 +2,11 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 07 Feb 2025 |  Dongjun Youn, Wonho Shin, Jaehyun Lee, Sukyoung Ryu, Joachim Breitner, Philippa Gardner, Sam Lindley, Matija Pretnar, Xiaojia Rao, Conrad Watt, and Andreas Rossberg. 2024. Bringing the WebAssembly Standard up to Speed with SpecTec. Proc. ACM Program. Lang. 8, PLDI, Article 210 (June 2024), 26 pages. https://doi.org/10.1145/3656440 |  |
+| 07 Mar 2025 | Mark Batty, Scott Owens, Susmit Sarkar, Peter Sewell, and Tjark Weber. 2011. Mathematizing C++ concurrency. POPL '11. ACM, New York, NY, USA, 55–66. https://doi.org/10.1145/1926385.1926394 |  |
+| 28 Feb 2025 | Tim Harris, Simon Marlow, Simon Peyton-Jones, and Maurice Herlihy. 2005. Composable memory transactions. In Proceedings of the tenth ACM SIGPLAN symposium on Principles and practice of parallel programming (PPoPP '05). Association for Computing Machinery, New York, NY, USA, 48–60. https://doi.org/10.1145/1065944.1065952 |  |
+| 21 Feb 2025 |  Richard J. Lipton. 1975. Reduction: a method of proving properties of parallel programs. Commun. ACM 18, 12 (Dec. 1975), 717–721. https://doi.org/10.1145/361227.361234 |  |
+| 14 Feb 2025 | Rayhana Amjad, Rob van Glabbeek, Liam O’Connor. The Infinite, in Finite Time. Preprint. |  |
+| 07 Feb 2025 | Dongjun Youn, Wonho Shin, Jaehyun Lee, Sukyoung Ryu, Joachim Breitner, Philippa Gardner, Sam Lindley, Matija Pretnar, Xiaojia Rao, Conrad Watt, and Andreas Rossberg. 2024. Bringing the WebAssembly Standard up to Speed with SpecTec. Proc. ACM Program. Lang. 8, PLDI, Article 210 (June 2024), 26 pages. https://doi.org/10.1145/3656440 |  |
 | 31 Jan 2025 | Alexander Bentkamp, Jasmin Blanchette, Visa Nummelin, Sophie Tourret, Petar Vukmirović, and Uwe Waldmann. 2023. Mechanical Mathematicians. Commun. ACM 66, 4 (April 2023), 80–90. https://doi.org/10.1145/3557998 |  |
 | 24 Jan 2025 | Aïna Linn Georges, Benjamin Peters, Laila Elbeheiry, Leo White, Stephen Dolan, Richard A. Eisenberg, Chris Casinghino, François Pottier, and Derek Dreyer. 2025. Data Race Freedom à la Mode. Proc. ACM Program. Lang. 9, POPL, Article 23 (January 2025), 31 pages. https://doi.org/10.1145/3704859 |  |
 | 13 Dec 2024 | Luyu Cheng and Lionel Parreaux. 2024. The Ultimate Conditional Syntax. Proc. ACM Program. Lang. 8, OOPSLA2, Article 306 (October 2024), 30 pages. https://doi.org/10.1145/3689746 |  |
