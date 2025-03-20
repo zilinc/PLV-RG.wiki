@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 19 Mar 2025 | Per Martin-Löf, Constructive Mathematics and Computer Programming, Editor(s): L. Jonathan Cohen, Jerzy Łoś, Helmut Pfeiffer, Klaus-Peter Podewski, Studies in Logic and the Foundations of Mathematics, Elsevier, Volume 104, 1982, Pages 153-175, https://doi.org/10.1016/S0049-237X(09)70189-2 |  |
 | 14 Mar 2025 | Zhuo Zoey Chen, Johannes Åman Pohjola, Christine Rizkallah. A Verified Cost Model for Call-by-Push-Value. Draft. |  |
 | 07 Mar 2025 | Mark Batty, Scott Owens, Susmit Sarkar, Peter Sewell, and Tjark Weber. 2011. Mathematizing C++ concurrency. POPL '11. ACM, New York, NY, USA, 55–66. https://doi.org/10.1145/1926385.1926394 |  |
 | 28 Feb 2025 | Tim Harris, Simon Marlow, Simon Peyton-Jones, and Maurice Herlihy. 2005. Composable memory transactions. In Proceedings of the tenth ACM SIGPLAN symposium on Principles and practice of parallel programming (PPoPP '05). Association for Computing Machinery, New York, NY, USA, 48–60. https://doi.org/10.1145/1065944.1065952 |  |
