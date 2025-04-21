@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 23 Apr 2025 | Cancelled due to public holidays |  |
 | 16 Apr 2025 | Iavor S. Diatchki, Mike Dodds, Harrison Goldstein, Bill Harris, David A. Holland, Benoit Razet, Cole Schlesinger, and Simon Winwood. 2024. Daedalus: Safer Document Parsing. Proc. ACM Program. Lang. 8, PLDI, Article 180 (June 2024), 25 pages. https://doi.org/10.1145/3656410 |  |
 | 09 Apr 2025 | Conrad Watt. 2018. Mechanising and verifying the WebAssembly specification. In Proceedings of the 7th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2018). Association for Computing Machinery, New York, NY, USA, 53–65. https://doi.org/10.1145/3167082 |  |
 | 02 Apr 2025 | Paul Downen, Zena M. Ariola, Simon Peyton Jones, and Richard A. Eisenberg. 2020. Kinds are calling conventions. Proc. ACM Program. Lang. 4, ICFP, Article 104 (August 2020), 29 pages. https://doi.org/10.1145/3408986 |  |
