@@ -2,7 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 21 May 2025 | David M. Cerna, Temur Kutsia. Anti-unification and Generalization: A Survey. Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI-23). Pages 6563-6573. https://doi.org/10.24963/ijcai.2023/736. The paper is [available from IJCAI](https://www.ijcai.org/proceedings/2023/736). |  |
+| 21 May 2025 | David M. Cerna, Temur Kutsia. Anti-unification and Generalization: A Survey. Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI-23). Pages 6563-6573. https://doi.org/10.24963/ijcai.2023/736 |  |
 | 14 May 2025 | Reynolds, J.C. 1984. Polymorphism is not set-theoretic. In: Kahn, G., MacQueen, D.B., Plotkin, G. (eds) Semantics of Data Types. SDT 1984. https://doi.org/10.1007/3-540-13346-1_7 |  |
 | 07 May 2025 | Martini, S. (2016). Several Types of Types in Programming Languages. In: Gadducci, F., Tavosanis, M. (eds) History and Philosophy of Computing. HaPoC 2015. IFIP Advances in Information and Communication Technology, vol 487. Springer, Cham. https://doi.org/10.1007/978-3-319-47286-7_15 |  |
 | 30 Apr 2025 |  Johannes Åman Pohjola and Arve Gengelbach. A mechanised semantics for HOL with Ad-hoc overloading. Elvira Albert and Laura Kovacs (editors). LPAR23. LPAR-23: 23rd International Conference on Logic for Programming, Artificial Intelligence and Reasoning, vol 73, pages 498-515. https://doi.org/10.29007/413d |  |
