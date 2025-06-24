@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 25 June 2025 | G. Pîrlea, V. Gladshtein, E. Kinsbruner, Q. Zhao, I. Sergey. Veil: A Framework for Automated and Interactive Verification of Transition Systems. CAV 2025 |  |
 | 18 June 2025 | Michael D. Adams, Eric Griffis, Thomas J. Porter, Sundara Vishnu Satish, Eric Zhao, and Cyrus Omar. 2025. Grove: A Bidirectionally Typed Collaborative Structure Editor Calculus. Proc. ACM Program. Lang. 9, POPL, Article 73 (January 2025), 29 pages. https://doi.org/10.1145/3704909 |  |
 | 11 June 2025 | No Reading Group |  |
 | 04 June 2025 | Erwig, M., Walkingshaw, E. 2012. Semantics First!. In: Sloane, A., Aßmann, U. (eds) Software Language Engineering. SLE 2011. Lecture Notes in Computer Science, vol 6940. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-28830-2_14 |  |
