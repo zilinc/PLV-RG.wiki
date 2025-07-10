@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 16 July 2025 | N. Villani, J. Hostert, D. Dreyer, and R. Jung. 2025. Tree Borrows. Proc. ACM Program. Lang. 9, PLDI, Article 188 (June 2025), 24 pages. https://doi.org/10.1145/3735592 |  |
+| 09 July 2025 | A. Gundry. C. McBride A tutorial implementation of dynamic pattern unification, A dependently typed programming language implementation pearl. Preprint. https://adam.gundry.co.uk/pub/pattern-unify/ |  |
+| 02 July 2025 | W. Swierstra. 2008. Data types à la carte. Journal of Functional Programming. 18(4):423-436. doi:[10.1017/S0956796808006758](https://doi.org/10.1017/S0956796808006758) |  |
 | 25 June 2025 | G. Pîrlea, V. Gladshtein, E. Kinsbruner, Q. Zhao, I. Sergey. Veil: A Framework for Automated and Interactive Verification of Transition Systems. CAV 2025 |  |
 | 18 June 2025 | Michael D. Adams, Eric Griffis, Thomas J. Porter, Sundara Vishnu Satish, Eric Zhao, and Cyrus Omar. 2025. Grove: A Bidirectionally Typed Collaborative Structure Editor Calculus. Proc. ACM Program. Lang. 9, POPL, Article 73 (January 2025), 29 pages. https://doi.org/10.1145/3704909 |  |
 | 11 June 2025 | No Reading Group |  |
