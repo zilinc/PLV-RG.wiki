@@ -2,13 +2,14 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 16 July 2025 | N. Villani, J. Hostert, D. Dreyer, and R. Jung. 2025. Tree Borrows. Proc. ACM Program. Lang. 9, PLDI, Article 188 (June 2025), 24 pages. https://doi.org/10.1145/3735592 |  |
-| 09 July 2025 | A. Gundry. C. McBride A tutorial implementation of dynamic pattern unification, A dependently typed programming language implementation pearl. Preprint. https://adam.gundry.co.uk/pub/pattern-unify/ |  |
-| 02 July 2025 | W. Swierstra. 2008. Data types à la carte. Journal of Functional Programming. 18(4):423-436. doi:[10.1017/S0956796808006758](https://doi.org/10.1017/S0956796808006758) |  |
-| 25 June 2025 | G. Pîrlea, V. Gladshtein, E. Kinsbruner, Q. Zhao, I. Sergey. Veil: A Framework for Automated and Interactive Verification of Transition Systems. CAV 2025 |  |
-| 18 June 2025 | Michael D. Adams, Eric Griffis, Thomas J. Porter, Sundara Vishnu Satish, Eric Zhao, and Cyrus Omar. 2025. Grove: A Bidirectionally Typed Collaborative Structure Editor Calculus. Proc. ACM Program. Lang. 9, POPL, Article 73 (January 2025), 29 pages. https://doi.org/10.1145/3704909 |  |
-| 11 June 2025 | No Reading Group |  |
-| 04 June 2025 | Erwig, M., Walkingshaw, E. 2012. Semantics First!. In: Sloane, A., Aßmann, U. (eds) Software Language Engineering. SLE 2011. Lecture Notes in Computer Science, vol 6940. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-28830-2_14 |  |
+| 23 Jul 2025 | David Chisnall, Colin Rothwell, Robert N.M. Watson, Jonathan Woodruff, Munraj Vadera, Simon W. Moore, Michael Roe, Brooks Davis, and Peter G. Neumann. 2015. Beyond the PDP-11: Architectural Support for a Memory-Safe C Abstract Machine. SIGARCH Comput. Archit. News 43, 1 (March 2015), 117–130. https://doi.org/10.1145/2786763.2694367 |  |
+| 16 Jul 2025 | N. Villani, J. Hostert, D. Dreyer, and R. Jung. 2025. Tree Borrows. Proc. ACM Program. Lang. 9, PLDI, Article 188 (June 2025), 24 pages. https://doi.org/10.1145/3735592 |  |
+| 09 Jul 2025 | A. Gundry. C. McBride A tutorial implementation of dynamic pattern unification, A dependently typed programming language implementation pearl. Preprint. https://adam.gundry.co.uk/pub/pattern-unify/ |  |
+| 02 Jul 2025 | W. Swierstra. 2008. Data types à la carte. Journal of Functional Programming. 18(4):423-436. doi:[10.1017/S0956796808006758](https://doi.org/10.1017/S0956796808006758) |  |
+| 25 Jun 2025 | G. Pîrlea, V. Gladshtein, E. Kinsbruner, Q. Zhao, I. Sergey. Veil: A Framework for Automated and Interactive Verification of Transition Systems. CAV 2025 |  |
+| 18 Jun 2025 | Michael D. Adams, Eric Griffis, Thomas J. Porter, Sundara Vishnu Satish, Eric Zhao, and Cyrus Omar. 2025. Grove: A Bidirectionally Typed Collaborative Structure Editor Calculus. Proc. ACM Program. Lang. 9, POPL, Article 73 (January 2025), 29 pages. https://doi.org/10.1145/3704909 |  |
+| 11 Jun 2025 | No Reading Group |  |
+| 04 Jun 2025 | Erwig, M., Walkingshaw, E. 2012. Semantics First!. In: Sloane, A., Aßmann, U. (eds) Software Language Engineering. SLE 2011. Lecture Notes in Computer Science, vol 6940. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-28830-2_14 |  |
 | 28 May 2025 | Carette, J., Farmer, W.M., Laskowski, P. (2018). HOL Light QE. In: Avigad, J., Mahboubi, A. (eds) Interactive Theorem Proving. ITP 2018. Lecture Notes in Computer Science, vol 10895. Springer, Cham. https://doi.org/10.1007/978-3-319-94821-8_13 |  |
 | 21 May 2025 | David M. Cerna, Temur Kutsia. Anti-unification and Generalization: A Survey. Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI-23). Pages 6563-6573. https://doi.org/10.24963/ijcai.2023/736 |  |
 | 14 May 2025 | Reynolds, J.C. 1984. Polymorphism is not set-theoretic. In: Kahn, G., MacQueen, D.B., Plotkin, G. (eds) Semantics of Data Types. SDT 1984. https://doi.org/10.1007/3-540-13346-1_7 |  |
