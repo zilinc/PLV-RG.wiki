@@ -11,7 +11,7 @@ The basic mechanics/rules are:
   * If you come across an interesting paper, please add it to the list of suggested papers.
 
 
-**When:** Wednesday 12:30-13:30 Melbourne local time. **NEW TIME (19/03/2025)**
+**When:** Tuesday 1:00-2:00pm Melbourne local time. **NEW TIME (29/07/2025)**
 
 **Where:** Physically in UniMelb and virtually on Zoom (join the mailing list and zulip to see the announced location).
 
