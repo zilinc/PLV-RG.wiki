@@ -2,6 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 26 Aug 2025 | Anton Lorenzen. 2025. Lightweight Testing of Persistent Amortized Time Complexity in the Credit Monad. Technical Report, University of Edinburgh. https://antonlorenzen.de/papers/creditmonad.pdf |  |
 | 19 Aug 2025 | P-E. Dagand. 2017. The essence of ornaments. Journal of Functional Programming. 27:e9. https://doi.org/10.1017/S0956796816000356 |  |
 | 12 Aug 2025 | Li-yao Xia, Yannick Zakowski, Paul He, Chung-Kil Hur, Gregory Malecha, Benjamin C. Pierce, and Steve Zdancewic. 2019. Interaction trees: representing recursive and impure programs in Coq. Proc. ACM Program. Lang. 4, POPL, Article 51 (January 2020), 32 pages. https://doi.org/10.1145/3371119 |  |
 | 05 Aug 2025 | Matthew A. Hammer, Khoo Yit Phang, Michael Hicks, and Jeffrey S. Foster. 2014. Adapton: composable, demand-driven incremental computation. In Proceedings of the 35th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI '14). Association for Computing Machinery, New York, NY, USA, 156–166. https://doi.org/10.1145/2594291.2594324 |  |
