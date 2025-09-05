@@ -2,6 +2,8 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 09 Sep 2025 | Pamela Zave. 2017. [Reasoning about identifier spaces: How to make Chord correct](https://www.pamelazave.com/TSE_Chord_final.pdf). IEEE Transactions on Software Engineering, 43(12):1144-1156, December , DOI=https://doi.org/10.1109/TSE.2017.2655056 |  |
+| 02 Sep 2025 | Max Willsey, Chandrakana Nandi, Yisu Remy Wang, Oliver Flatt, Zachary Tatlock, and Pavel Panchekha. 2021. Egg: Fast and extensible equality saturation. Proc. ACM Program. Lang. 5, POPL, Article 23 (January 2021), 29 pages. https://doi.org/10.1145/3434304 |  |
 | 26 Aug 2025 | Anton Lorenzen. 2025. Lightweight Testing of Persistent Amortized Time Complexity in the Credit Monad. Technical Report, University of Edinburgh. https://antonlorenzen.de/papers/creditmonad.pdf |  |
 | 19 Aug 2025 | P-E. Dagand. 2017. The essence of ornaments. Journal of Functional Programming. 27:e9. https://doi.org/10.1017/S0956796816000356 |  |
 | 12 Aug 2025 | Li-yao Xia, Yannick Zakowski, Paul He, Chung-Kil Hur, Gregory Malecha, Benjamin C. Pierce, and Steve Zdancewic. 2019. Interaction trees: representing recursive and impure programs in Coq. Proc. ACM Program. Lang. 4, POPL, Article 51 (January 2020), 32 pages. https://doi.org/10.1145/3371119 |  |
