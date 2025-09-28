@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 30 Sep 2025 | Sacha-Élie Ayoun, Xavier Denis, Petar Maksimović, and Philippa Gardner. 2025. A Hybrid Approach to Semi-automated Rust Verification. Proc. ACM Program. Lang. 9, PLDI, Article 186 (June 2025), 23 pages. https://doi.org/10.1145/3729289 |  |
+| 23 Sep 2025 | Presentation of Neil's PhD research, on a formalised dependently typed DSL for data serialisation/deserialisation. | Neil |
+| 16 Sep 2025 | Conor McBride. 2008. Clowns to the left of me, jokers to the right (pearl): dissecting data structures. In Proceedings of the 35th annual ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '08). Association for Computing Machinery, New York, NY, USA, 287–295. https://doi.org/10.1145/1328438.1328474 |  |
 | 09 Sep 2025 | Pamela Zave. 2017. [Reasoning about identifier spaces: How to make Chord correct](https://www.pamelazave.com/TSE_Chord_final.pdf). IEEE Transactions on Software Engineering, 43(12):1144-1156, December , DOI=https://doi.org/10.1109/TSE.2017.2655056 |  |
 | 02 Sep 2025 | Max Willsey, Chandrakana Nandi, Yisu Remy Wang, Oliver Flatt, Zachary Tatlock, and Pavel Panchekha. 2021. Egg: Fast and extensible equality saturation. Proc. ACM Program. Lang. 5, POPL, Article 23 (January 2021), 29 pages. https://doi.org/10.1145/3434304 |  |
 | 26 Aug 2025 | Anton Lorenzen. 2025. Lightweight Testing of Persistent Amortized Time Complexity in the Credit Monad. Technical Report, University of Edinburgh. https://antonlorenzen.de/papers/creditmonad.pdf |  |
