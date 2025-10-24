@@ -2,6 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 28 Oct 2025 | Talk: Paraconsistent Mathematics Formalized in Isabelle. <br>This is an introduction to paraconsistent (inconsistency-tolerant) logic and mathematics, as formalized in Isabelle. | Zach, Ellie |
+| 21 Oct 2025 | Hrutvik Kanabar, Samuel Vivien, Oskar Abrahamsson, Magnus O. Myreen, Michael Norrish, Johannes Åman Pohjola, and Riccardo Zanetti. 2023. PureCake: A Verified Compiler for a Lazy Functional Language. Proc. ACM Program. Lang. 7, PLDI, Article 145 (June 2023), 25 pages. https://doi.org/10.1145/3591259 |  |
+| 14 Oct 2025 | Gerard P. Huet. 1973. The undecidability of unification in third order logic. Information and Control, Volume 22, Issue 3. Pages 257-267. ISSN 0019-9958. https://doi.org/10.1016/S0019-9958(73)90301-X |  |
+| 07 Oct 2025 | Robin Milner. 1978. A theory of type polymorphism in programming. Journal of Computer and System Sciences 17, 3 (December 1978), 348–375. https://doi.org/10.1016/0022-0000(78)90014-4 |  |
 | 30 Sep 2025 | Sacha-Élie Ayoun, Xavier Denis, Petar Maksimović, and Philippa Gardner. 2025. A Hybrid Approach to Semi-automated Rust Verification. Proc. ACM Program. Lang. 9, PLDI, Article 186 (June 2025), 23 pages. https://doi.org/10.1145/3729289 |  |
 | 23 Sep 2025 | Presentation of Neil's PhD research, on a formalised dependently typed DSL for data serialisation/deserialisation. | Neil |
 | 16 Sep 2025 | Conor McBride. 2008. Clowns to the left of me, jokers to the right (pearl): dissecting data structures. In Proceedings of the 35th annual ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '08). Association for Computing Machinery, New York, NY, USA, 287–295. https://doi.org/10.1145/1328438.1328474 |  |
