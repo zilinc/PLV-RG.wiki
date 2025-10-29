@@ -2,7 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 04 Nov 2025 | Talk: Edwin Park. Formalising Oracle Computability in Lean.<br>We formalise foundational results in degree theory in Lean, up to Kleene and Post’s theorem on the existence of incomparable sets below the halting set K. We build our theory from a concrete model of
+| 04 Nov 2025 | Talk: Edwin Park. Formalising Oracle Computability in Lean. <br>We formalise foundational results in degree theory in Lean, up to Kleene and Post’s theorem on the existence of incomparable sets below the halting set K. We build our theory from a concrete model of
 computation, namely Kleene’s μ-recursive functions, without relying on synthetic computability axioms. We demonstrate that, contrary to
 previous assumptions, such a non-synthetic formalisation of computability theory does not result in a large overhead in proofs, once
 basic primitives like the evaluation and use function are constructed. | Edwin Park |
