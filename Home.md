@@ -28,7 +28,7 @@ We have a mailing list and a Zulip channel for announcements and discussions. Pl
 
 ## Suggested Papers
 
-[Suggested papers page](https://github.com/zilinc/PLV-RG/wiki/Suggested-Papers)
+[Suggested papers page](https://github.com/zilinc/PLV-RG/wiki/Suggested-Papers) *Obsolete.*
 
-If you have paper suggestions, please add them to this list.
+Paper suggestions are now posted in the Zulip channel.
 
