@@ -2,9 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 10 Feb 2025 | Luc Maranget. 2008. Compiling pattern matching to good decision trees. In Proceedings of the 2008 ACM SIGPLAN workshop on ML - ML ’08, 2008. ACM Press, Victoria, BC, Canada, 35. https://doi.org/10.1145/1411304.1411311 |  |
-| 03 Feb 2025 | Patrick Redmond, Jonathan Castello, José Manuel Calderón Trilla, and Lindsey Kuper. 2025. Exploring the Theory and Practice of Concurrency in the Entity-Component-System Pattern. Proc. ACM Program. Lang. 9, OOPSLA2 (October 2025), 1–28. https://doi.org/10.1145/3763050 |  |
-| 27 Jan 2025 | David Binder and Lean Ermantraut. The Algebra of Patterns. In 39th European Conference on Object-Oriented Programming (ECOOP 2025). Leibniz International Proceedings in Informatics (LIPIcs), Volume 333, pp. 2:1-2:28, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2025) https://doi.org/10.4230/LIPIcs.ECOOP.2025.2 |  |
+| 10 Feb 2026 | Luc Maranget. 2008. Compiling pattern matching to good decision trees. In Proceedings of the 2008 ACM SIGPLAN workshop on ML - ML ’08, 2008. ACM Press, Victoria, BC, Canada, 35. https://doi.org/10.1145/1411304.1411311 |  |
+| 03 Feb 2026 | Patrick Redmond, Jonathan Castello, José Manuel Calderón Trilla, and Lindsey Kuper. 2025. Exploring the Theory and Practice of Concurrency in the Entity-Component-System Pattern. Proc. ACM Program. Lang. 9, OOPSLA2 (October 2025), 1–28. https://doi.org/10.1145/3763050 |  |
+| 27 Jan 2026 | David Binder and Lean Ermantraut. The Algebra of Patterns. In 39th European Conference on Object-Oriented Programming (ECOOP 2025). Leibniz International Proceedings in Informatics (LIPIcs), Volume 333, pp. 2:1-2:28, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2025) https://doi.org/10.4230/LIPIcs.ECOOP.2025.2 |  |
 | 20 Jan 2026 | Olivier Danvy. 2003. A Rational Deconstruction of Landin’s SECD Machine. BRICS Report Series 33 (October 2003). https://doi.org/10.7146/brics.v10i33.21801 |  |
 | 13 Jan 2026 | P. J. Landin, The Mechanical Evaluation of Expressions, The Computer Journal, Volume 6, Issue 4, January 1964, Pages 308–320, https://doi.org/10.1093/comjnl/6.4.308 |  |
 | 09 Dec 2025 | Ralf Hinze, Nicolas Wu, and Jeremy Gibbons. 2015. Conjugate Hylomorphisms -- Or: The Mother of All Structured Recursion Schemes. In Proceedings of the 42nd Annual ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL '15). Association for Computing Machinery, New York, NY, USA, 527–538. https://doi.org/10.1145/2676726.2676989 |  |
