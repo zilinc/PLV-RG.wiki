@@ -2,8 +2,7 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
-| 24 Mar 2026 |  C. A. R. Hoare. 1974. Monitors: an operating system structuring concept. Commun. ACM 17, 10 (Oct. 1974), 549–557.
-https://doi.org/10.1145/355620.361161 |  |
+| 24 Mar 2026 | C. A. R. Hoare. 1974. Monitors: an operating system structuring concept. Commun. ACM 17, 10 (Oct. 1974), 549–557. https://doi.org/10.1145/355620.361161 |  |
 | 17 Mar 2026 | Richard Bornat, Cristiano Calcagno, Peter O’Hearn, and Matthew Parkinson. Permission accounting in separation logic. POPL ’05, page 259–270, https://doi.org/10.1145/1040305.1040327 |  |
 | 10 Mar 2026 | Cormac Flanagan, Amr Sabry, Bruce F. Duba, and Matthias Felleisen. 1993. The essence of compiling with continuations. SIGPLAN Not. 28, 6 (June 1993), 237–247. https://doi.org/10.1145/173262.155113 |  |
 | 03 Mar 2026 | Amr Sabry and Matthias Felleisen. 1992. Reasoning about programs in continuation-passing style. SIGPLAN Lisp Pointers V, 1 (January 1992), 288–298. https://doi.org/10.1145/141478.141563 |  |
