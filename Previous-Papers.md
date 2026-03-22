@@ -2,6 +2,13 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 24 Mar 2026 |  C. A. R. Hoare. 1974. Monitors: an operating system structuring concept. Commun. ACM 17, 10 (Oct. 1974), 549–557.
+https://doi.org/10.1145/355620.361161 |  |
+| 17 Mar 2026 | Richard Bornat, Cristiano Calcagno, Peter O’Hearn, and Matthew Parkinson. Permission accounting in separation logic. POPL ’05, page 259–270, https://doi.org/10.1145/1040305.1040327 |  |
+| 10 Mar 2026 | Cormac Flanagan, Amr Sabry, Bruce F. Duba, and Matthias Felleisen. 1993. The essence of compiling with continuations. SIGPLAN Not. 28, 6 (June 1993), 237–247. https://doi.org/10.1145/173262.155113 |  |
+| 03 Mar 2026 | Amr Sabry and Matthias Felleisen. 1992. Reasoning about programs in continuation-passing style. SIGPLAN Lisp Pointers V, 1 (January 1992), 288–298. https://doi.org/10.1145/141478.141563 |  |
+| 24 Feb 2026 | (Continued) William R. Cook, Walter Hill, and Peter S. Canning. 1989. Inheritance is not subtyping. In Proceedings of the 17th ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '90). Association for Computing Machinery, New York, NY, USA, 125–135. https://doi.org/10.1145/96709.96721 |  |
+| 17 Feb 2026 | William R. Cook, Walter Hill, and Peter S. Canning. 1989. Inheritance is not subtyping. In Proceedings of the 17th ACM SIGPLAN-SIGACT symposium on Principles of programming languages (POPL '90). Association for Computing Machinery, New York, NY, USA, 125–135. https://doi.org/10.1145/96709.96721 |  |
 | 10 Feb 2026 | Luc Maranget. 2008. Compiling pattern matching to good decision trees. In Proceedings of the 2008 ACM SIGPLAN workshop on ML - ML ’08, 2008. ACM Press, Victoria, BC, Canada, 35. https://doi.org/10.1145/1411304.1411311 |  |
 | 03 Feb 2026 | Patrick Redmond, Jonathan Castello, José Manuel Calderón Trilla, and Lindsey Kuper. 2025. Exploring the Theory and Practice of Concurrency in the Entity-Component-System Pattern. Proc. ACM Program. Lang. 9, OOPSLA2 (October 2025), 1–28. https://doi.org/10.1145/3763050 |  |
 | 27 Jan 2026 | David Binder and Lean Ermantraut. The Algebra of Patterns. In 39th European Conference on Object-Oriented Programming (ECOOP 2025). Leibniz International Proceedings in Informatics (LIPIcs), Volume 333, pp. 2:1-2:28, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2025) https://doi.org/10.4230/LIPIcs.ECOOP.2025.2 |  |
