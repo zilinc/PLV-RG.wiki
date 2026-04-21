@@ -2,6 +2,10 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 21 Apr 2026 | Tom Schrijvers, Maciej Piróg, Nicolas Wu, and Mauro Jaskelioff. 2019. Monad transformers and modular algebraic effects: what binds them together. In Proceedings of the 12th ACM SIGPLAN International Symposium on Haskell (Haskell 2019), August 08, 2019. Association for Computing Machinery, New York, NY, USA, 98–113. https://doi.org/10.1145/3331545.3342595 |  |
+| 14 Apr 2026 | sections 4 through 10 inclusive of: Andrey Mokhov, Neil Mitchell, and Simon Peyton Jones. 2020. Build systems à la carte: Theory and practice. Journal of Functional Programming 30, (January 2020), e11. https://doi.org/10.1017/S0956796820000088 |  |
+| 07 Apr 2026 | sections 1 through 5 inclusive of: Andrey Mokhov, Neil Mitchell, and Simon Peyton Jones. 2020. Build systems à la carte: Theory and practice. Journal of Functional Programming 30, (January 2020), e11. https://doi.org/10.1017/S0956796820000088 |  |
+| 31 Mar 2026 | John H. Howard. 1976. Proving monitors. Commun. ACM 19, 5 (May 1976), 273–279. https://doi.org/10.1145/360051.360079 |  |
 | 24 Mar 2026 | C. A. R. Hoare. 1974. Monitors: an operating system structuring concept. Commun. ACM 17, 10 (Oct. 1974), 549–557. https://doi.org/10.1145/355620.361161 |  |
 | 17 Mar 2026 | Richard Bornat, Cristiano Calcagno, Peter O’Hearn, and Matthew Parkinson. Permission accounting in separation logic. POPL ’05, page 259–270, https://doi.org/10.1145/1040305.1040327 |  |
 | 10 Mar 2026 | Cormac Flanagan, Amr Sabry, Bruce F. Duba, and Matthias Felleisen. 1993. The essence of compiling with continuations. SIGPLAN Not. 28, 6 (June 1993), 237–247. https://doi.org/10.1145/173262.155113 |  |
