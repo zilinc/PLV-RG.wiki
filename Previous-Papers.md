@@ -2,6 +2,9 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 12 May 2026 | William R. Cook. 2009. On understanding data abstraction, revisited. In Proceedings of the 24th ACM SIGPLAN conference on Object oriented programming systems languages and applications (OOPSLA ’09), October 25, 2009. Association for Computing Machinery, New York, NY, USA, 557–572. https://doi.org/10.1145/1640089.1640133 |  |
+| 05 May 2026 | Daan Leijen. 2017. Structured asynchrony with algebraic effects. In Proceedings of the 2nd ACM SIGPLAN International Workshop on Type-Driven Development (TyDe 2017), September 03, 2017. Association for Computing Machinery, New York, NY, USA, 16–29.  https://doi.org/10.1145/3122975.3122977 |  |
+| 28 Apr 2026 | Sam Lindley. 2014. Algebraic effects and effect handlers for idioms and arrows. In Proceedings of the 10th ACM SIGPLAN workshop on Generic programming, August 26, 2014. ACM, Gothenburg Sweden, 47–58. https://doi.org/10.1145/2633628.2633636 |  |
 | 21 Apr 2026 | Tom Schrijvers, Maciej Piróg, Nicolas Wu, and Mauro Jaskelioff. 2019. Monad transformers and modular algebraic effects: what binds them together. In Proceedings of the 12th ACM SIGPLAN International Symposium on Haskell (Haskell 2019), August 08, 2019. Association for Computing Machinery, New York, NY, USA, 98–113. https://doi.org/10.1145/3331545.3342595 |  |
 | 14 Apr 2026 | sections 4 through 10 inclusive of: Andrey Mokhov, Neil Mitchell, and Simon Peyton Jones. 2020. Build systems à la carte: Theory and practice. Journal of Functional Programming 30, (January 2020), e11. https://doi.org/10.1017/S0956796820000088 |  |
 | 07 Apr 2026 | sections 1 through 5 inclusive of: Andrey Mokhov, Neil Mitchell, and Simon Peyton Jones. 2020. Build systems à la carte: Theory and practice. Journal of Functional Programming 30, (January 2020), e11. https://doi.org/10.1017/S0956796820000088 |  |
