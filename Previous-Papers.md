@@ -6,8 +6,7 @@ In reverse chronological order.
 | 07 Jul 2026 | Stefan Lucks, Norina Marie Grosch, and Joshua König. 2017. Taming the Length Field in Binary Data: Calc-Regular Languages. In 2017 IEEE Security and Privacy Workshops (SPW), May 2017. 66–79. https://doi.org/10.1109/SPW.2017.33 |  |
 | 30 Jun 2026 | John Sarracino, Gang Tan, and Greg Morrisett. 2022. Certified Parsing of Dependent Regular Grammars. In 2022 IEEE Security and Privacy Workshops (SPW), May 2022. IEEE, San Francisco, CA, USA, 113–123. https://doi.org/10.1109/SPW54247.2022.9833893 |  |
 | 23 Jun 2026 | Owens, S., Reppy, J., & Turon, A. (2009). Regular-expression derivatives re-examined. Journal of Functional Programming, 19(2), 173-190. https://doi.org/10.1017/S0956796808007090 |  |
-| 16 Jun 2026 | Moon, David, Andrew Blinn, Thomas J. Porter, and Cyrus Omar. Syntactic Completions with Material Obligations. Proceedings of
-the ACM on Programming Languages 9, no. OOPSLA2 (2025): 3669–95. https://doi.org/10.1145/3763182. |  |
+| 16 Jun 2026 | Moon, David, Andrew Blinn, Thomas J. Porter, and Cyrus Omar. Syntactic Completions with Material Obligations. Proceedings of the ACM on Programming Languages 9, no. OOPSLA2 (2025): 3669–95. https://doi.org/10.1145/3763182. |  |
 | 09 Jun 2026 | Porter, Thomas J., Marisa Kirisame, Ivan Wei, Pavel Panchekha, and Cyrus Omar. Incremental Bidirectional Typing via Order
 Maintenance. Proceedings of the ACM on Programming Languages 9, no. OOPSLA2 (2025): 1865–92. https://doi.org/10.1145/3763117. |  |
 | 02 Jun 2026 | Eric Zhao, Raef Maroof, Anand Dukkipati, Andrew Blinn, Zhiyi Pan, and Cyrus Omar. 2024. Total Type Error Localization and Recovery with Holes. Proc. ACM Program. Lang. 8, POPL, Article 68 (January 2024), 28 pages. https://doi.org/10.1145/3632910 |  |
