@@ -2,6 +2,17 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 14 Jul 2026 | Henry G. Baker. 1994. Linear logic and permutation stacks—the Forth shall be first. SIGARCH Comput. Archit. News 22, 1 (March 1994), 34–43. https://doi.org/10.1145/181993.181999 |  |
+| 07 Jul 2026 | Stefan Lucks, Norina Marie Grosch, and Joshua König. 2017. Taming the Length Field in Binary Data: Calc-Regular Languages. In 2017 IEEE Security and Privacy Workshops (SPW), May 2017. 66–79. https://doi.org/10.1109/SPW.2017.33 |  |
+| 30 Jun 2026 | John Sarracino, Gang Tan, and Greg Morrisett. 2022. Certified Parsing of Dependent Regular Grammars. In 2022 IEEE Security and Privacy Workshops (SPW), May 2022. IEEE, San Francisco, CA, USA, 113–123. https://doi.org/10.1109/SPW54247.2022.9833893 |  |
+| 23 Jun 2026 | Owens, S., Reppy, J., & Turon, A. (2009). Regular-expression derivatives re-examined. Journal of Functional Programming, 19(2), 173-190. https://doi.org/10.1017/S0956796808007090 |  |
+| 16 Jun 2026 | Moon, David, Andrew Blinn, Thomas J. Porter, and Cyrus Omar. Syntactic Completions with Material Obligations. Proceedings of
+the ACM on Programming Languages 9, no. OOPSLA2 (2025): 3669–95. https://doi.org/10.1145/3763182. |  |
+| 09 Jun 2026 | Porter, Thomas J., Marisa Kirisame, Ivan Wei, Pavel Panchekha, and Cyrus Omar. Incremental Bidirectional Typing via Order
+Maintenance. Proceedings of the ACM on Programming Languages 9, no. OOPSLA2 (2025): 1865–92. https://doi.org/10.1145/3763117. |  |
+| 02 Jun 2026 | Eric Zhao, Raef Maroof, Anand Dukkipati, Andrew Blinn, Zhiyi Pan, and Cyrus Omar. 2024. Total Type Error Localization and Recovery with Holes. Proc. ACM Program. Lang. 8, POPL, Article 68 (January 2024), 28 pages. https://doi.org/10.1145/3632910 |  |
+| 26 May 2026 | Andrey Mokhov, Georgy Lukyanov, Simon Marlow, and Jeremie Dimino. 2019. Selective applicative functors. Proc. ACM Program. Lang. 3, ICFP, Article 90 (August 2019), 29 pages. https://doi.org/10.1145/3341694 |  |
+| 19 May 2026 | Sam Lindley, Philip Wadler, and Jeremy Yallop. 2011. Idioms are Oblivious, Arrows are Meticulous, Monads are Promiscuous. Electronic Notes in Theoretical Computer Science 229, 5 (March 2011), 97–117. https://doi.org/10.1016/j.entcs.2011.02.018 |  |
 | 12 May 2026 | William R. Cook. 2009. On understanding data abstraction, revisited. In Proceedings of the 24th ACM SIGPLAN conference on Object oriented programming systems languages and applications (OOPSLA ’09), October 25, 2009. Association for Computing Machinery, New York, NY, USA, 557–572. https://doi.org/10.1145/1640089.1640133 |  |
 | 05 May 2026 | Daan Leijen. 2017. Structured asynchrony with algebraic effects. In Proceedings of the 2nd ACM SIGPLAN International Workshop on Type-Driven Development (TyDe 2017), September 03, 2017. Association for Computing Machinery, New York, NY, USA, 16–29.  https://doi.org/10.1145/3122975.3122977 |  |
 | 28 Apr 2026 | Sam Lindley. 2014. Algebraic effects and effect handlers for idioms and arrows. In Proceedings of the 10th ACM SIGPLAN workshop on Generic programming, August 26, 2014. ACM, Gothenburg Sweden, 47–58. https://doi.org/10.1145/2633628.2633636 |  |
