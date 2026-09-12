@@ -2,6 +2,15 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 15 Sep 2026 | Xing Li, Yao Li, Peter Schachte, and Christine Rizkallah. 2026. The Memorist Tale: Every Thunk Every Cost All At Once. In Programming Languages and Systems, 2026. Springer Nature Switzerland, Cham, 463–492. https://doi.org/10.1007/978-3-032-22720-1_17 |  |
+| 08 Sep 2026 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP (July 2019), 114:1-114:23. https://doi.org/10.1145/3341718 |  |
+| 01 Sep 2026 | Vilem-Benjamin Liepelt, Danielle Marshall, Dominic Orchard, Vineet Rajani, and Michael Vollmer. 2026. On Graded Coeffect Types for Information-Flow Control. In Languages, Compilers, Analysis - From Beautiful Theory to Useful Practice: Essays Dedicated to Alan Mycroft on the Occasion of His Retirement, Dominic Orchard, Tomas Petricek and Jeremy Singer (eds.). Springer Nature Switzerland, Cham, 114–148. https://doi.org/10.1007/978-3-032-08187-2_7 |  |
+| 25 Aug 2026 | Tomas Petricek, Dominic Orchard, and Alan Mycroft. 2013. Coeffects: Unified Static Analysis of Context-Dependence. In Automata, Languages, and Programming, Fedor V. Fomin, Rūsiņš Freivalds, Marta Kwiatkowska and David Peleg (eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 385–397. https://doi.org/10.1007/978-3-642-39212-2_35 |  |
+| 18 Aug 2026 | Vilem Liepelt, Danielle Marshall, and Dominic Orchard. 2026. Same Coeffect, Different Base: Connecting Two Dominant Approaches to Graded Types. https://doi.org/10.1145/3828697 |  |
+| 11 Aug 2026 | Frank McSherry, Derek Murray, Rebecca Isaacs, and Michael Isard. 2013. Differential dataflow. In Proceedings of CIDR 2013, January 2013. |  |
+| 04 Aug 2026 | Martín Abadi, Frank McSherry, and Gordon D. Plotkin. 2015. Foundations of Differential Dataflow. In Foundations of Software Science and Computation Structures, 2015. Springer, Berlin, Heidelberg, 71–83. https://doi.org/10.1007/978-3-662-46678-0_5 |  |
+| 28 Jul 2026 | Daniel Kiyoshi Hashimoto Vouzella de Andrade and Hugo Musso Gualandi. 2024. Converting Combinatory Logic to and from Concatenative Calculus. In Simpósio Brasileiro de Linguagens de Programação (SBLP), September 30, 2024. SBC, 17–25. https://doi.org/10.5753/sblp.2024.3460 |  |
+| 21 Jul 2026 | Robert Kleffner. 2017. A Foundation for Typed Concatenative Languages. |  |
 | 14 Jul 2026 | Henry G. Baker. 1994. Linear logic and permutation stacks—the Forth shall be first. SIGARCH Comput. Archit. News 22, 1 (March 1994), 34–43. https://doi.org/10.1145/181993.181999 |  |
 | 07 Jul 2026 | Stefan Lucks, Norina Marie Grosch, and Joshua König. 2017. Taming the Length Field in Binary Data: Calc-Regular Languages. In 2017 IEEE Security and Privacy Workshops (SPW), May 2017. 66–79. https://doi.org/10.1109/SPW.2017.33 |  |
 | 30 Jun 2026 | John Sarracino, Gang Tan, and Greg Morrisett. 2022. Certified Parsing of Dependent Regular Grammars. In 2022 IEEE Security and Privacy Workshops (SPW), May 2022. IEEE, San Francisco, CA, USA, 113–123. https://doi.org/10.1109/SPW54247.2022.9833893 |  |
