@@ -2,6 +2,18 @@ In reverse chronological order.
 
 | Date | Paper | Presented By |
 | --- | --- | --- |
+| 01 Dec 2026 | Delia Kesner. 2007. The Theory of Calculi with Explicit Substitutions Revisited. In Computer Science Logic, 2007. Springer, Berlin, Heidelberg, 238–252. https://doi.org/10.1007/978-3-540-74915-8_20 |  |
+| 24 Nov 2026 | Sky Wilshaw and Graham Hutton. Flow Typing: A New Lens on Linearity.
+https://people.cs.nott.ac.uk/pszgmh/bib.html#flow-typing |  |
+| 17 Nov 2026 | Thierry Coquand. 1996. An algorithm for type-checking dependent types. Science of Computer Programming 26, 1–3 (May 1996), 167–177. https://doi.org/10.1016/0167-6423(95)00021-6 |  |
+| 10 Nov 2026 | Julien Simonnet, Matthieu Lemerre, and Mihaela Sighireanu. 2024. A Dependent Nominal Physical Type System for Static Analysis of Memory in Low Level Code. Proc. ACM Program. Lang. 8, OOPSLA2, Article 272 (October 2024), 30 pages. https://doi.org/10.1145/3689712 |  |
+| 03 Nov 2026 | Public holiday |  |
+| 27 Oct 2026 | Exequiel Rivas and Mauro Jaskelioff. 2014. Notions of Computation as Monoids. https://doi.org/10.48550/arXiv.1406.4823 |  |
+| 20 Oct 2026 | Martin Hofmann. 2000. A Type System for Bounded Space and Functional In-Place Update—Extended Abstract. In Programming Languages and Systems, 2000. Springer, Berlin, Heidelberg, 165–179. https://doi.org/10.1007/3-540-46425-5_11 |  |
+| 13 Oct 2026 | Philip Wadler. 2003. Call-by-value is dual to call-by-name. In Proceedings of the eighth ACM SIGPLAN international conference on Functional programming (ICFP ’03), August 25, 2003. Association for Computing Machinery, New York, NY, USA, 189–201. https://doi.org/10.1145/944705.944723 |  |
+| 06 Oct 2026 | Philipp Schuster, Marius Müller, Klaus Ostermann, and Jonathan Immanuel Brachthäuser. 2025. Compiling Classical Sequent Calculus to Stock Hardware: The Duality of Compilation. Proc. ACM Program. Lang. 9, OOPSLA1 (April 2025), 1746–1773. https://doi.org/10.1145/3720507 |  |
+| 29 Sep 2026 | David Binder, Marco Tzschentke, Marius Müller, and Klaus Ostermann. 2024. Grokking the Sequent Calculus (Functional Pearl). Proc. ACM Program. Lang. 8, ICFP (August 2024), 395–425. https://doi.org/10.1145/3674639 |  |
+| 22 Sep 2026 | Beniamino Accattoli, Giulio Guerrieri, and Maico Leberle. 2019. Types by Need. In Programming Languages and Systems, 2019. Springer International Publishing, Cham, 410–439. https://doi.org/10.1007/978-3-030-17184-1_15 |  |
 | 15 Sep 2026 | Xing Li, Yao Li, Peter Schachte, and Christine Rizkallah. 2026. The Memorist Tale: Every Thunk Every Cost All At Once. In Programming Languages and Systems, 2026. Springer Nature Switzerland, Cham, 463–492. https://doi.org/10.1007/978-3-032-22720-1_17 |  |
 | 08 Sep 2026 | Jennifer Hackett and Graham Hutton. 2019. Call-by-need is clairvoyant call-by-value. Proc. ACM Program. Lang. 3, ICFP (July 2019), 114:1-114:23. https://doi.org/10.1145/3341718 |  |
 | 01 Sep 2026 | Vilem-Benjamin Liepelt, Danielle Marshall, Dominic Orchard, Vineet Rajani, and Michael Vollmer. 2026. On Graded Coeffect Types for Information-Flow Control. In Languages, Compilers, Analysis - From Beautiful Theory to Useful Practice: Essays Dedicated to Alan Mycroft on the Occasion of His Retirement, Dominic Orchard, Tomas Petricek and Jeremy Singer (eds.). Springer Nature Switzerland, Cham, 114–148. https://doi.org/10.1007/978-3-032-08187-2_7 |  |
