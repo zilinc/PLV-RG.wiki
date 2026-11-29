@@ -3,8 +3,7 @@ In reverse chronological order.
 | Date | Paper | Presented By |
 | --- | --- | --- |
 | 01 Dec 2026 | Delia Kesner. 2007. The Theory of Calculi with Explicit Substitutions Revisited. In Computer Science Logic, 2007. Springer, Berlin, Heidelberg, 238–252. https://doi.org/10.1007/978-3-540-74915-8_20 |  |
-| 24 Nov 2026 | Sky Wilshaw and Graham Hutton. Flow Typing: A New Lens on Linearity.
-https://people.cs.nott.ac.uk/pszgmh/bib.html#flow-typing |  |
+| 24 Nov 2026 | Sky Wilshaw and Graham Hutton. Flow Typing: A New Lens on Linearity. https://people.cs.nott.ac.uk/pszgmh/bib.html#flow-typing |  |
 | 17 Nov 2026 | Thierry Coquand. 1996. An algorithm for type-checking dependent types. Science of Computer Programming 26, 1–3 (May 1996), 167–177. https://doi.org/10.1016/0167-6423(95)00021-6 |  |
 | 10 Nov 2026 | Julien Simonnet, Matthieu Lemerre, and Mihaela Sighireanu. 2024. A Dependent Nominal Physical Type System for Static Analysis of Memory in Low Level Code. Proc. ACM Program. Lang. 8, OOPSLA2, Article 272 (October 2024), 30 pages. https://doi.org/10.1145/3689712 |  |
 | 03 Nov 2026 | Public holiday |  |
